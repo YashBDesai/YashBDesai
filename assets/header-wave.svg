@@ -1,72 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 210" width="100%">
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="2048" height="768"
+     viewBox="0 0 2048 768">
+
   <defs>
-    <linearGradient id="wave-grad-main" x1="0%" y1="0%" x2="100%" y2="25%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="28%" stop-color="#22305E" />
-      <stop offset="50%" stop-color="#334480" />
-      <stop offset="72%" stop-color="#22305E" />
-      <stop offset="100%" stop-color="#0d1117" />
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#030817"/>
+      <stop offset="50%" stop-color="#101d50"/>
+      <stop offset="100%" stop-color="#020610"/>
     </linearGradient>
-    <linearGradient id="wave-grad-glow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.2" />
-      <stop offset="50%" stop-color="#8DA2FF" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.2" />
+
+    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2636a4" stop-opacity=".15"/>
+      <stop offset="50%" stop-color="#6579ff" stop-opacity=".65"/>
+      <stop offset="100%" stop-color="#2738a5" stop-opacity=".15"/>
     </linearGradient>
+
+    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#111b62" stop-opacity=".2"/>
+      <stop offset="50%" stop-color="#5266dc" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#192c82" stop-opacity=".2"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#536bff" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#2636a4" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+
+    <filter id="textGlow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <style>
-    .title {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 56px;
-      font-weight: 700;
-      fill: #ffffff;
-      text-anchor: middle;
-      letter-spacing: -0.5px;
-    }
-    .subtitle {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      font-size: 18.5px;
-      font-weight: 500;
-      fill: #ffffff;
-      text-anchor: middle;
-      letter-spacing: 0.6px;
-    }
-    .hero-text {
-      animation: fadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-    @keyframes fadeUp {
-      0% { opacity: 0; transform: translateY(6px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-  </style>
+  <!-- Background -->
+  <rect width="2048" height="768" fill="url(#background)"/>
 
-  <!-- Layer 1: Deep translucent ambient swell (opacity 0.38) -->
-  <path fill="url(#wave-grad-glow)" opacity="0.38" d="M0,0 L854,0 L854,158 C690,205 510,122 340,165 C190,202 85,175 0,152 Z">
-    <animate attributeName="d" dur="14s" repeatCount="indefinite"
-      values="M0,0 L854,0 L854,158 C690,205 510,122 340,165 C190,202 85,175 0,152 Z;
-              M0,0 L854,0 L854,174 C670,130 490,206 310,155 C165,115 75,188 0,168 Z;
-              M0,0 L854,0 L854,158 C690,205 510,122 340,165 C190,202 85,175 0,152 Z" />
+  <!-- Ambient glow -->
+  <ellipse cx="1024" cy="300" rx="850" ry="320"
+           fill="url(#glow)" filter="url(#blur)">
+    <animate attributeName="opacity"
+             values=".5;.9;.5"
+             dur="9s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Moving background light -->
+  <ellipse cx="500" cy="300" rx="400" ry="160"
+           fill="#4058e8" opacity=".13" filter="url(#blur)">
+    <animate attributeName="cx"
+             values="300;1700;300"
+             dur="24s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <!-- Main animated wave -->
+  <path fill="url(#wave1)" opacity=".75">
+    <animate attributeName="d"
+      dur="12s"
+      repeatCount="indefinite"
+      values="
+      M0 220 C350 150 550 280 900 220 C1250 160 1550 120 2048 190 L2048 510 C1600 570 1350 490 1000 550 C650 600 320 530 0 500 Z;
+      M0 190 C350 260 550 130 900 200 C1250 280 1550 260 2048 170 L2048 510 C1600 450 1350 570 1000 520 C650 470 320 590 0 500 Z;
+      M0 220 C350 150 550 280 900 220 C1250 160 1550 120 2048 190 L2048 510 C1600 570 1350 490 1000 550 C650 600 320 530 0 500 Z"/>
   </path>
 
-  <!-- Layer 2: Mid counter-wave layer (opacity 0.62) -->
-  <path fill="url(#wave-grad-main)" opacity="0.62" d="M0,0 L854,0 L854,166 C660,125 480,202 295,158 C155,125 65,182 0,162 Z">
-    <animate attributeName="d" dur="11s" repeatCount="indefinite"
-      values="M0,0 L854,0 L854,166 C660,125 480,202 295,158 C155,125 65,182 0,162 Z;
-              M0,0 L854,0 L854,148 C680,196 500,126 320,174 C170,206 80,145 0,148 Z;
-              M0,0 L854,0 L854,166 C660,125 480,202 295,158 C155,125 65,182 0,162 Z" />
+  <!-- Second animated wave -->
+  <path fill="url(#wave2)" opacity=".65">
+    <animate attributeName="d"
+      dur="16s"
+      repeatCount="indefinite"
+      values="
+      M0 310 C400 240 650 360 1000 290 C1400 210 1700 260 2048 300 L2048 580 C1650 530 1400 620 1000 570 C600 520 300 630 0 570 Z;
+      M0 280 C400 350 650 230 1000 310 C1400 380 1700 210 2048 270 L2048 580 C1650 640 1400 520 1000 590 C600 650 300 500 0 570 Z;
+      M0 310 C400 240 650 360 1000 290 C1400 210 1700 260 2048 300 L2048 580 C1650 530 1400 620 1000 570 C600 520 300 630 0 570 Z"/>
   </path>
 
-  <!-- Layer 3: Primary sculpted foreground wave (opacity 0.92) -->
-  <path fill="url(#wave-grad-main)" opacity="0.92" d="M0,0 L854,0 L854,148 C705,192 525,118 355,160 C205,196 95,168 0,144 Z">
-    <animate attributeName="d" dur="9s" repeatCount="indefinite"
-      values="M0,0 L854,0 L854,148 C705,192 525,118 355,160 C205,196 95,168 0,144 Z;
-              M0,0 L854,0 L854,162 C685,122 505,194 325,148 C175,112 85,176 0,158 Z;
-              M0,0 L854,0 L854,148 C705,192 525,118 355,160 C205,196 95,168 0,144 Z" />
+  <!-- Fine flowing light lines -->
+  <path fill="none" stroke="#7287ff" stroke-width="2" opacity=".5">
+    <animate attributeName="d"
+      dur="18s" repeatCount="indefinite"
+      values="
+      M0 480 C400 400 650 540 1000 470 S1650 420 2048 460;
+      M0 450 C400 530 650 390 1000 490 S1650 500 2048 430;
+      M0 480 C400 400 650 540 1000 470 S1650 420 2048 460"/>
   </path>
 
-  <!-- Typography -->
-  <g class="hero-text">
-    <text x="427" y="84" class="title">Morgan Engle</text>
-    <text x="427" y="124" class="subtitle">Product-Minded Designer • Creative Producer • System Architect</text>
+  <path fill="none" stroke="#465bdf" stroke-width="2" opacity=".45">
+    <animate attributeName="d"
+      dur="14s" repeatCount="indefinite"
+      values="
+      M0 580 C450 650 700 530 1050 580 S1650 650 2048 590;
+      M0 610 C450 540 700 650 1050 570 S1650 540 2048 620;
+      M0 580 C450 650 700 530 1050 580 S1650 650 2048 590"/>
+  </path>
+
+  <!-- Twinkling stars -->
+  <g fill="#dce6ff">
+    <circle cx="180" cy="180" r="3">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="360" cy="300" r="2">
+      <animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1650" cy="190" r="3">
+      <animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1840" cy="340" r="2">
+      <animate attributeName="opacity" values="1;.2;1" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1400" cy="110" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="380" r="2">
+      <animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
   </g>
+
+  <!-- Heading -->
+  <text x="1024" y="355"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="112"
+        font-weight="700"
+        fill="#ffffff"
+        filter="url(#textGlow)">
+    Yash Desai
+  </text>
+
+  <!-- Subtitle -->
+  <text x="1024" y="453"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="43"
+        font-weight="500"
+        fill="#e0e7ff">
+    Computer Engineering Student
+    <tspan fill="#8298ff"> • </tspan>
+    Developer
+    <tspan fill="#8298ff"> • </tspan>
+    Problem Solver
+  </text>
+
 </svg>
