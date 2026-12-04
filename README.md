@@ -1,122 +1,108 @@
-\<div align="center">\
-&#x20; \<picture>\
-&#x20;   \<img src="./assets/header-wave.svg" width="100%" alt="Morgan Engle" />\
-&#x20; \</picture>\
-\
-&#x20; \<picture>\
-&#x20;   \<img src="./assets/typing-tagline.svg" width="360" alt="Dynamic Tagline" />\
-&#x20; \</picture>\
-&#x20; \<br />\
-\
-&#x20; I focus on how products feel and function. Bridging design systems, creative direction, and modern AI prototyping to ship real, usable MVPs without slow boilerplate.\
-\</div>\
-\
-\
-\---\
-\
-\<p>\<b>🔭 COSMIC TELEMETRY\</b>\<br />\<sub>ecosystem \&amp; repository star map\</sub>\</p>\
-\
-\<p align="center">\
-&#x20; \<a href="https\://github.com/morgan-mordata?tab=repositories">\
-&#x20;   \<img src="./galaxy.svg" width="100%" alt="Morgan Engle Whirling Repo Galaxy" />\
-&#x20; \</a>\
-\</p>\
-\
-\---\
-\
-\<p>\<b>✦ BRIGHTEST STARS\</b>\<br />\<sub>what i'm building, managing \&amp; contributing to\</sub>\</p>\
-\
-🏗️  \*\*[MorData]\(https\://mordata.io):\*\* Sovereign registry & enterprise discovery infrastructure.\<br />\
-\
-🌌  \*\*[Glass&Void]\(https\://www\.glassandvoid.com):\*\* Optical intelligence hub & field companion for photographers.\<br />\
-\
-〰️  \*\*[WVFM Labs]\(https\://wvfmlabs.com):\*\* Creative studio house producing client products, media, and visual systems.\<br />\
-\
-🛸  \*\*[Moonizen]\(https\://moonizens.com) / [Moonizen Studios]\(https\://moonizenstudios.com):\*\* Contributing to studio production, creative strategy, and digital experiences.\<br />\
-\
-🧩  \*\*Sandbox Projects:\*\* AI-driven UI patterns, utility tools, and design-led MVPs.\
-\
-\
-\---\
-\
-\<p>\<b>🧭 INTERACTIVE BREAKDOWN\</b>\<br />\<sub>tap to expand or collapse\</sub>\</p>\
-\
-\<details>\
-&#x20; \<summary>⚡ \<strong>Core Capabilities \&amp; Focus\</strong>\</summary>\
-&#x20; \<br />\
-&#x20; \
-&#x20; 🎯 \<strong>UI/UX Architecture:\</strong> End-to-end user flows, interactive wireframes, and scalable interface systems.\<br />\
-&#x20; \
-&#x20; 🪩 \<strong>Creative Direction:\</strong> Brand identity, bespoke vector systems, and cohesive product storytelling.\<br />\
-&#x20; \
-&#x20; ⚡ \<strong>Rapid AI Prototyping:\</strong> Translating complex product logic into functional MVPs with AI-assisted workflows.\<br />\
-&#x20; \
-&#x20; 🛠️ \<strong>Product Production:\</strong> Technical scoping, asset pipelines, and hands-on studio delivery from concept to launch.\
-\</details>\
-\
-\
-\<details>\
-&#x20; \<summary>🧰 \<strong>Creative \&amp; AI Build Stack\</strong>\</summary>\
-&#x20; \<br />\
-\
-\| Domain | Tools \&amp; Platforms |\
-\| :--- | :--- |\
-\| \*\*Design \&amp; UI/UX\*\*  | Figma, Visme, Hand-Coded SVG Systems |\
-\| \*\*AI Prototyping\*\*  | Grok, Google AI Studio, OpenAI Codex |\
-\| \*\*Studio \&amp; Production\*\*  | GitHub Workflows, Asset Pipelines, WVFM Labs |\
-\
-\</details>\
-\
-\
-\
-\---\
-\
-\<p align="center">\
-&#x20; \<i>"Focusing on utility, visual precision, and seamless user experiences."\</i> \
-\</p>\
-\
-\<p align="center">\
-&#x20; \<a href="https\://www\.linkedin.com/in/morgan-engle-599aa5211">\<img src="./assets/linkedin.svg" height="24" alt="LinkedIn" />\</a>\
-&#x20; \<a href="https\://x.com/Morgan_MLE">\<img src="./assets/x.svg" height="24" alt="X" />\</a>\
-&#x20; \<a href="https\://www\.instagram.com/morganengle93">\<img src="./assets/instagram.svg" height="24" alt="Instagram" />\</a>\
-&#x20; \<a href="https\://open.spotify.com/user/wx3y2nmx5w3mc001m8ny65i91">\<img src="./assets/spotify.svg" height="24" alt="Spotify" />\</a>\
-\</p>\
-\
-\<p align="center">\
-&#x20; \<a href="https\://github.com/morgan-mordata">\<img src="./assets/github.svg" height="22" alt="GitHub" />\</a>\
-&#x20; \<a href="https\://Mordata.io">\<img src="./assets/mordata.svg" height="22" alt="MorData.io" />\</a>\
-&#x20; \<a href="https\://x.com/MorData_IO">\<img src="./assets/mordata-x.svg" height="22" alt="@MorData_IO" />\</a>\
-\</p>\
-\
-\<p align="center">\
-\<p align="center">\
-&#x20; \<a href="https\://open.spotify.com/playlist/5XYymhLN9Fx6ZT8r0GEQ1C">\
-&#x20;   \<img src="./cognitive-yield.svg" width="460" alt="Cognitive Yield — Spotify Playlist by Morgan Engle" />\
-&#x20; \</a>\
-&#x20; \<br />\
-&#x20; \<sub>\<i>Zero-vocal electronic \&amp; ambient for multi-hour builds\</i>\</sub>\
-\</p>\
-\
-\
-\<p align="center">\
-&#x20; \<picture>\
-&#x20;   \<img src="./assets/footer-wave.svg" width="100%" alt="Footer wave" />\
-&#x20; \</picture>\
-\</p>\
-\
-\
-\---\
-\
-\## 🛠️ Use This Template\
-\
-Built with custom hand-coded SVGs (\`#05070D\` / \`#334480\` / \`#8DA2FF\`)—no third-party stat trackers, rate-limited metric cards, or bloated badge walls.\
-\
-1\. [Fork this repository]\(https\://github.com/morgan-mordata/morgan-mordata/fork) (or click [Use this template]\(https\://github.com/morgan-mordata/morgan-mordata/generate) and set it to \*\*Public\*\*) and rename it to \`\<your-username>\`.\
-2\. Follow the [SVG & Asset Customization Guide]\(./CUSTOMIZE.md) to swap node labels, audio metadata, and colors.\
-3\. Update the bio, project links, and destination URLs in \`README.md\` with your own.\
-\
-\> If you use this template for your profile, consider giving the repo a \*\*Star\*\* ⭐ so other developers can find it.\
-\
-Just want the star map? Copy [\`galaxy.svg\`]\(./galaxy.svg) standalone into your existing profile repo. Released under the \*\*[MIT License]\(./LICENSE)\*\*.\
 
-now edit this file with my information
+<div align="center">
+  <picture>
+    <img src="./assets/header-wave.svg" width="100%" alt="Yash Desai" />
+  </picture>
+
+  <picture>
+    <img src="./assets/typing-tagline.svg" width="360" alt="Dynamic Tagline" />
+  </picture>
+  <br />
+
+  I'm a Computer Engineering student and developer passionate about building meaningful digital products. Bridging full-stack development, AI engineering, creative problem-solving, and modern UI/UX to turn complex ideas into functional, real-world applications.
+</div>
+
+---
+
+<p><b>🔭 COSMIC TELEMETRY</b><br /><sub>my ecosystem &amp; repository star map</sub></p>
+
+<p align="center">
+  <a href="https://github.com/YashBDesai?tab=repositories">
+    <img src="./galaxy.svg" width="100%" alt="Yash Desai Repository Galaxy" />
+  </a>
+</p>
+
+---
+
+<p><b>✦ BRIGHTEST STARS</b><br /><sub>what i'm building, managing &amp; contributing to</sub></p>
+
+🤖 **[PersonaAI](https://personaai-samy.vercel.app/):** AI-driven personal development platform featuring conversational roleplay, social mentoring, voice experiences, micro-learning, and performance tracking.<br />
+
+🛡️ **[Conduit](https://conduit-face.vercel.app/):** Autonomous multi-agent vulnerability patching pipeline that scans repositories, analyzes security issues, generates verified fixes, and automates GitHub pull requests.<br />
+
+⚖️ **[Justice Route](https://justice-route.vercel.app/):** AI-assisted police investigation platform focused on FIR analysis, CCTV request generation, precise location intelligence, and case investigation workflows.<br />
+
+🎓 **[VikasSetu](https://vikassetu-aamchi-shala.vercel.app/):** Educational platform designed to support preschool teachers with child records, attendance, observations, progress tracking, activities, and recommendations.<br />
+
+🧩 **Sandbox Projects:** Exploring AI-driven applications, automation, developer tools, creative interfaces, and experimental digital experiences.
+
+---
+
+<p><b>🧭 INTERACTIVE BREAKDOWN</b><br /><sub>tap to expand or collapse</sub></p>
+
+<details>
+  <summary>⚡ <strong>Core Capabilities &amp; Focus</strong></summary>
+  <br />
+
+  🎯 <strong>Frontend Development:</strong> Building responsive user interfaces, interactive experiences, and modern web applications using React and Next.js.<br />
+
+  ⚙️ <strong>Backend Development:</strong> Developing REST APIs, server-side functionality, and application architecture using Node.js, Express, and FastAPI.<br />
+
+  🤖 <strong>AI Engineering &amp; Integration:</strong> Building AI-powered applications, integrating LLM APIs, and experimenting with multi-agent workflows and intelligent automation.<br />
+
+  🛡️ <strong>Problem Solving &amp; Security:</strong> Exploring automated vulnerability analysis, intelligent debugging, and practical software engineering solutions.<br />
+
+  🛠️ <strong>Product Development:</strong> Turning complex ideas into functional applications through prototyping, experimentation, and continuous iteration.
+</details>
+
+<details>
+  <summary>🧰 <strong>Development &amp; AI Build Stack</strong></summary>
+  <br />
+
+  | Domain | Tools &amp; Platforms |
+  | :--- | :--- |
+  | **Programming Languages** | C, JavaScript, Python |
+  | **Frontend Development** | React, Next.js, HTML, CSS |
+  | **Backend Development** | Node.js, Express.js, FastAPI |
+  | **Databases** | MongoDB, SQLite |
+  | **AI &amp; Integration** | LLM APIs, Gemini, AI-assisted workflows |
+  | **Development Tools** | Git, GitHub, VS Code |
+  | **Deployment** | Vercel |
+
+</details>
+
+<details>
+  <summary>🌱 <strong>Currently Exploring</strong></summary>
+  <br />
+
+  - Advanced full-stack development and scalable application architecture.
+  - AI agents, multi-agent systems, and intelligent automation.
+  - AI-powered developer tools and security workflows.
+  - Creative UI/UX and interactive web experiences.
+  - Building practical products that solve real-world problems.
+
+</details>
+
+---
+
+<p align="center">
+  <i>"Turning ideas into products, problems into solutions, and curiosity into code."</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YashBDesai">
+    <img src="./assets/github.svg" height="24" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <img src="./assets/footer-wave.svg" width="100%" alt="Footer wave" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <sub>Designed with curiosity, built with code, and always evolving. ✦</sub>
+</p>
