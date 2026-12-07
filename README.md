@@ -34,6 +34,8 @@
 
 🎓 **[VikasSetu](https://vikassetu-aamchi-shala.vercel.app/):** Educational platform designed to support preschool teachers with child records, attendance, observations, progress tracking, activities, and recommendations.<br />
 
+🔍 **[FindIt](https://findit-tracker.vercel.app/):** FindIt is a Fr. CRCE campus lost-and-found tracker that uses a hash table, max-heap, graph BFS, queue and stack to give instant search, urgent-first listing, nearby-location matching, fair claim review and undoable staff actions.<br />
+
 🧩 **Sandbox Projects:** Exploring AI-driven applications, automation, developer tools, creative interfaces, and experimental digital experiences.
 
 ---
