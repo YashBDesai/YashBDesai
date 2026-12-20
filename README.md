@@ -17,6 +17,13 @@
 <p><b>🔭 COSMIC TELEMETRY</b><br /><sub>my ecosystem &amp; repository star map</sub></p>
 
 <p align="center">
+  <img
+    src="./project-orbits.svg"
+    alt="Yash Desai Repository Galaxy"
+    width="100%"
+  />
+</p>
+<p align="center">
   <a href="https://github.com/YashBDesai?tab=repositories">
     <img src="./galaxy.svg" width="100%" alt="Yash Desai Repository Galaxy" />
   </a>
