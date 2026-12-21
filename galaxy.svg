@@ -1,1505 +1,284 @@
-
-image(20261220-070234).webp
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="2048" height="768"
-     viewBox="0 0 2048 768">
-
-  <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#030817"/>
-      <stop offset="50%" stop-color="#101d50"/>
-      <stop offset="100%" stop-color="#020610"/>
-    </linearGradient>
-
-    <linearGradient id="wave1" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2636a4" stop-opacity=".15"/>
-      <stop offset="50%" stop-color="#6579ff" stop-opacity=".65"/>
-      <stop offset="100%" stop-color="#2738a5" stop-opacity=".15"/>
-    </linearGradient>
-
-    <linearGradient id="wave2" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#111b62" stop-opacity=".2"/>
-      <stop offset="50%" stop-color="#5266dc" stop-opacity=".55"/>
-      <stop offset="100%" stop-color="#192c82" stop-opacity=".2"/>
-    </linearGradient>
-
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#536bff" stop-opacity=".35"/>
-      <stop offset="100%" stop-color="#2636a4" stop-opacity="0"/>
-    </radialGradient>
-
-    <filter id="blur">
-      <feGaussianBlur stdDeviation="45"/>
-    </filter>
-
-    <filter id="textGlow">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
-
-  <!-- Background -->
-  <rect width="2048" height="768" fill="url(#background)"/>
-
-  <!-- Ambient glow -->
-  <ellipse cx="1024" cy="300" rx="850" ry="320"
-           fill="url(#glow)" filter="url(#blur)">
-    <animate attributeName="opacity"
-             values=".5;.9;.5"
-             dur="9s" repeatCount="indefinite"/>
-  </ellipse>
-
-  <!-- Moving background light -->
-  <ellipse cx="500" cy="300" rx="400" ry="160"
-           fill="#4058e8" opacity=".13" filter="url(#blur)">
-    <animate attributeName="cx"
-             values="300;1700;300"
-             dur="24s" repeatCount="indefinite"/>
-  </ellipse>
-
-  <!-- Main animated wave -->
-  <path fill="url(#wave1)" opacity=".75">
-    <animate attributeName="d"
-      dur="12s"
-      repeatCount="indefinite"
-      values="
-      M0 220 C350 150 550 280 900 220 C1250 160 1550 120 2048 190 L2048 510 C1600 570 1350 490 1000 550 C650 600 320 530 0 500 Z;
-      M0 190 C350 260 550 130 900 200 C1250 280 1550 260 2048 170 L2048 510 C1600 450 1350 570 1000 520 C650 470 320 590 0 500 Z;
-      M0 220 C350 150 550 280 900 220 C1250 160 1550 120 2048 190 L2048 510 C1600 570 1350 490 1000 550 C650 600 320 530 0 500 Z"/>
-  </path>
-
-  <!-- Second animated wave -->
-  <path fill="url(#wave2)" opacity=".65">
-    <animate attributeName="d"
-      dur="16s"
-      repeatCount="indefinite"
-      values="
-      M0 310 C400 240 650 360 1000 290 C1400 210 1700 260 2048 300 L2048 580 C1650 530 1400 620 1000 570 C600 520 300 630 0 570 Z;
-      M0 280 C400 350 650 230 1000 310 C1400 380 1700 210 2048 270 L2048 580 C1650 640 1400 520 1000 590 C600 650 300 500 0 570 Z;
-      M0 310 C400 240 650 360 1000 290 C1400 210 1700 260 2048 300 L2048 580 C1650 530 1400 620 1000 570 C600 520 300 630 0 570 Z"/>
-  </path>
-
-  <!-- Fine flowing light lines -->
-  <path fill="none" stroke="#7287ff" stroke-width="2" opacity=".5">
-    <animate attributeName="d"
-      dur="18s" repeatCount="indefinite"
-      values="
-      M0 480 C400 400 650 540 1000 470 S1650 420 2048 460;
-      M0 450 C400 530 650 390 1000 490 S1650 500 2048 430;
-      M0 480 C400 400 650 540 1000 470 S1650 420 2048 460"/>
-  </path>
-
-  <path fill="none" stroke="#465bdf" stroke-width="2" opacity=".45">
-    <animate attributeName="d"
-      dur="14s" repeatCount="indefinite"
-      values="
-      M0 580 C450 650 700 530 1050 580 S1650 650 2048 590;
-      M0 610 C450 540 700 650 1050 570 S1650 540 2048 620;
-      M0 580 C450 650 700 530 1050 580 S1650 650 2048 590"/>
-  </path>
-
-  <!-- Twinkling stars -->
-  <g fill="#dce6ff">
-    <circle cx="180" cy="180" r="3">
-      <animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="360" cy="300" r="2">
-      <animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1650" cy="190" r="3">
-      <animate attributeName="opacity" values=".2;1;.2" dur="5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1840" cy="340" r="2">
-      <animate attributeName="opacity" values="1;.2;1" dur="3.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1400" cy="110" r="2">
-      <animate attributeName="opacity" values=".2;1;.2" dur="4.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="90" cy="380" r="2">
-      <animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- Heading -->
-  <text x="1024" y="355"
-        text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="112"
-        font-weight="700"
-        fill="#ffffff"
-        filter="url(#textGlow)">
-    Yash Desai
-  </text>
-
-  <!-- Subtitle -->
-  <text x="1024" y="453"
-        text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif"
-        font-size="43"
-        font-weight="500"
-        fill="#e0e7ff">
-    Computer Engineering Student
-    <tspan fill="#8298ff"> • </tspan>
-    Developer
-    <tspan fill="#8298ff"> • </tspan>
-    Problem Solver
-  </text>
-
-</svg>
-
-you have to reduce the size of this box of my name. also add some more design elements in it just give me code for it, analyze whole code and you have to give mee crazzy design elements in this design because it is on my first page of github
-<svg xmlns="http://www.w3.org/2000/svg"
-     xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="1200" height="260"
-     viewBox="0 0 1200 260"
-     role="img"
-     aria-labelledby="title desc">
-
-  <title id="title">Yash Desai</title>
-  <desc id="desc">
-    Computer Engineering Student, Developer and Problem Solver.
-    An animated pixel-art cosmic landscape.
-  </desc>
-
-  <defs>
-
-    <!-- COSMIC BACKGROUND -->
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#030510"/>
-      <stop offset="35%" stop-color="#090f29"/>
-      <stop offset="65%" stop-color="#151e50"/>
-      <stop offset="85%" stop-color="#353477"/>
-      <stop offset="100%" stop-color="#6453ac"/>
-    </linearGradient>
-
-    <radialGradient id="nebula">
-      <stop offset="0%" stop-color="#526dff" stop-opacity=".38"/>
-      <stop offset="45%" stop-color="#3946b7" stop-opacity=".18"/>
-      <stop offset="100%" stop-color="#182260" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="purpleNebula">
-      <stop offset="0%" stop-color="#a855f7" stop-opacity=".22"/>
-      <stop offset="100%" stop-color="#5926bc" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="horizon">
-      <stop offset="0%" stop-color="#e9adff" stop-opacity=".85"/>
-      <stop offset="35%" stop-color="#9980ff" stop-opacity=".5"/>
-      <stop offset="100%" stop-color="#5552da" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- TYPOGRAPHY -->
-    <linearGradient id="nameGradient" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="65%" stop-color="#f1f4ff"/>
-      <stop offset="100%" stop-color="#aabaff"/>
-    </linearGradient>
-
-    <linearGradient id="accent">
-      <stop offset="0%" stop-color="#63eaff"/>
-      <stop offset="50%" stop-color="#8da2ff"/>
-      <stop offset="100%" stop-color="#c28aff"/>
-    </linearGradient>
-
-    <linearGradient id="leftLine">
-      <stop offset="0%" stop-color="#718aff" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#91caff" stop-opacity=".9"/>
-    </linearGradient>
-
-    <linearGradient id="rightLine">
-      <stop offset="0%" stop-color="#91caff" stop-opacity=".9"/>
-      <stop offset="100%" stop-color="#718aff" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- PLANET -->
-    <radialGradient id="planet" cx="28%" cy="20%" r="82%">
-      <stop offset="0%" stop-color="#c5d5ff"/>
-      <stop offset="20%" stop-color="#8a9aff"/>
-      <stop offset="48%" stop-color="#5960ce"/>
-      <stop offset="75%" stop-color="#34358a"/>
-      <stop offset="100%" stop-color="#131942"/>
-    </radialGradient>
-
-    <radialGradient id="planetAura">
-      <stop offset="0%" stop-color="#677bff" stop-opacity=".5"/>
-      <stop offset="60%" stop-color="#7284ff" stop-opacity=".15"/>
-      <stop offset="100%" stop-color="#687aff" stop-opacity="0"/>
-    </radialGradient>
-
-    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#7582e8"/>
-      <stop offset="30%" stop-color="#c7dbff"/>
-      <stop offset="65%" stop-color="#b29bff"/>
-      <stop offset="100%" stop-color="#6365d9"/>
-    </linearGradient>
-
-    <linearGradient id="planetShadow" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="25%" stop-color="#050824" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#03071e" stop-opacity=".8"/>
-    </linearGradient>
-
-    <clipPath id="planetClip">
-      <circle r="49"/>
-    </clipPath>
-
-    <!-- LANDSCAPE -->
-    <linearGradient id="mountainBack" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#45468e"/>
-      <stop offset="100%" stop-color="#22285e"/>
-    </linearGradient>
-
-    <linearGradient id="mountainFront" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#171e4a"/>
-      <stop offset="100%" stop-color="#0b102b"/>
-    </linearGradient>
-
-    <linearGradient id="lake" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#393d89"/>
-      <stop offset="45%" stop-color="#1c2459"/>
-      <stop offset="100%" stop-color="#070d24"/>
-    </linearGradient>
-
-    <linearGradient id="reflection">
-      <stop offset="0%" stop-color="#989cff" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#cfbaff" stop-opacity=".85"/>
-      <stop offset="100%" stop-color="#989cff" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- LIGHT EFFECTS -->
-    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="3" result="glow"/>
-      <feMerge>
-        <feMergeNode in="glow"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <filter id="largeGlow" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="12"/>
-    </filter>
-
-    <filter id="nameGlow" x="-30%" y="-60%" width="160%" height="220%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feFlood flood-color="#778cff" flood-opacity=".42"/>
-      <feComposite in2="blur" operator="in"/>
-      <feMerge>
-        <feMergeNode/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <linearGradient id="meteor">
-      <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="20%" stop-color="#94dfff" stop-opacity=".9"/>
-      <stop offset="100%" stop-color="#718bff" stop-opacity="0"/>
-    </linearGradient>
-
-    <!-- PIXEL STARS -->
-    <g id="star">
-      <path d="M-1-5 H1 V-1 H5 V1 H1 V5 H-1 V1 H-5 V-1 H-1Z"
-            fill="#dceaff"/>
-      <rect x="-1" y="-1" width="2" height="2" fill="#ffffff"/>
-    </g>
-
-    <g id="diamond">
-      <path d="M0-5 L2-2 L5 0 L2 2 L0 5 L-2 2 L-5 0 L-2-2Z"
-            fill="#a5c9ff"/>
-    </g>
-
-    <!-- PROCEDURAL STAR FIELD -->
-    <pattern id="stars" width="237" height="137"
-             patternUnits="userSpaceOnUse">
-      <g fill="#d5e2ff">
-        <rect x="9" y="18" width="1.5" height="1.5" opacity=".7"/>
-        <rect x="26" y="93" width="1" height="1" opacity=".5"/>
-        <rect x="48" y="37" width="2" height="2" opacity=".65"/>
-        <rect x="67" y="115" width="1.5" height="1.5" opacity=".4"/>
-        <rect x="84" y="11" width="1" height="1" opacity=".8"/>
-        <rect x="109" y="57" width="1.5" height="1.5" opacity=".5"/>
-        <rect x="135" y="88" width="1" height="1" opacity=".7"/>
-        <rect x="151" y="25" width="1.8" height="1.8" opacity=".65"/>
-        <rect x="173" y="120" width="1" height="1" opacity=".6"/>
-        <rect x="198" y="49" width="1.5" height="1.5" opacity=".8"/>
-        <rect x="218" y="101" width="1" height="1" opacity=".6"/>
-        <rect x="229" y="9" width="1.5" height="1.5" opacity=".5"/>
-      </g>
-      <g fill="#8da8ff">
-        <rect x="18" y="58" width="1.5" height="1.5"/>
-        <rect x="76" y="78" width="1" height="1"/>
-        <rect x="118" y="126" width="2" height="2"/>
-        <rect x="160" y="66" width="1.5" height="1.5"/>
-        <rect x="209" y="22" width="1" height="1"/>
-      </g>
-    </pattern>
-
-    <!-- PIXEL PINE TREE -->
-    <g id="tree" fill="currentColor">
-      <path d="
-        M-1 0 H1 V4 H3 V8 H5 V12 H3 V14
-        H6 V18 H8 V21 H5 V23 H8 V26
-        H10 V29 H2 V34 H-2 V29 H-10 V26
-        H-8 V23 H-5 V21 H-8 V18 H-6 V14
-        H-3 V12 H-5 V8 H-3 V4 H-1Z"/>
-    </g>
-
-    <clipPath id="bannerClip">
-      <rect width="1200" height="260" rx="15"/>
-    </clipPath>
-
-    <style>
-      .twinkle-a {
-        animation: twinkle 3s ease-in-out infinite;
-      }
-
-      .twinkle-b {
-        animation: twinkle 4.5s ease-in-out infinite reverse;
-      }
-
-      .twinkle-c {
-        animation: twinkle 2.6s ease-in-out infinite;
-        animation-delay: -1.3s;
-      }
-
-      .planet-float {
-        animation: planetFloat 8s ease-in-out infinite;
-      }
-
-      .rocket-float {
-        animation: rocketFloat 5s ease-in-out infinite;
-      }
-
-      .engine {
-        animation: enginePulse .38s ease-in-out infinite alternate;
-        transform-origin: 0px 31px;
-      }
-
-      .meteor-a {
-        animation: shootingStar 9s linear infinite;
-      }
-
-      .meteor-b {
-        animation: shootingStar 13s linear infinite;
-        animation-delay: -6s;
-      }
-
-      .meteor-c {
-        animation: shootingStar 17s linear infinite;
-        animation-delay: -3s;
-      }
-
-      .ambient {
-        animation: ambientPulse 8s ease-in-out infinite;
-      }
-
-      .water-a {
-        animation: waterMove 6s ease-in-out infinite;
-      }
-
-      .water-b {
-        animation: waterMove 8s ease-in-out infinite reverse;
-      }
-
-      .orbit {
-        animation: orbitFlow 16s linear infinite;
-      }
-
-      .cursor {
-        animation: cursorBlink 1.2s steps(1) infinite;
-      }
-
-      .code-icon {
-        animation: iconGlow 4s ease-in-out infinite;
-      }
-
-      .name {
-        font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
-        font-size: 62px;
-        font-weight: 800;
-        letter-spacing: -2px;
-      }
-
-      .subtitle {
-        font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
-        font-size: 23px;
-        font-weight: 500;
-        letter-spacing: .25px;
-      }
-
-      .mobile-copy {
-        display: none;
-      }
-
-      @keyframes twinkle {
-        0%, 100% { opacity: .2; }
-        50% { opacity: 1; }
-      }
-
-      @keyframes planetFloat {
-        0%, 100% { transform: translateY(0); }
-        50% { transform: translateY(-7px); }
-      }
-
-      @keyframes rocketFloat {
-        0%, 100% { transform: translate(0, 0); }
-        50% { transform: translate(7px, -9px); }
-      }
-
-      @keyframes enginePulse {
-        from { transform: scaleY(.75); opacity: .8; }
-        to { transform: scaleY(1.25); opacity: 1; }
-      }
-
-      @keyframes shootingStar {
-        0% {
-          transform: translate(0, 0);
-          opacity: 0;
-        }
-        3% { opacity: 1; }
-        11% { opacity: .9; }
-        16%, 100% {
-          transform: translate(-260px, 130px);
-          opacity: 0;
-        }
-      }
-
-      @keyframes ambientPulse {
-        0%, 100% { opacity: .55; }
-        50% { opacity: 1; }
-      }
-
-      @keyframes waterMove {
-        0%, 100% {
-          transform: translateX(-8px);
-          opacity: .45;
-        }
-        50% {
-          transform: translateX(8px);
-          opacity: .9;
-        }
-      }
-
-      @keyframes orbitFlow {
-        to { stroke-dashoffset: -160; }
-      }
-
-      @keyframes cursorBlink {
-        0%, 49% { opacity: 1; }
-        50%, 100% { opacity: .12; }
-      }
-
-      @keyframes iconGlow {
-        0%, 100% { opacity: .65; }
-        50% { opacity: 1; }
-      }
-
-      @media (max-width: 650px) {
-        .desktop-copy { display: none; }
-        .mobile-copy { display: inline; }
-        .code-icon { display: none; }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; }
-        .meteor-a, .meteor-b, .meteor-c { opacity: 0; }
-      }
-    </style>
-  </defs>
-
-  <g clip-path="url(#bannerClip)">
-
-    <!-- ================================================= -->
-    <!-- 01. DEEP SPACE                                    -->
-    <!-- ================================================= -->
-
-    <rect width="1200" height="260" fill="url(#sky)"/>
-
-    <ellipse cx="600" cy="115" rx="480" ry="220"
-             fill="url(#nebula)" class="ambient"/>
-
-    <ellipse cx="185" cy="145" rx="280" ry="180"
-             fill="url(#purpleNebula)"/>
-
-    <ellipse cx="1040" cy="105" rx="250" ry="180"
-             fill="url(#purpleNebula)"/>
-
-    <ellipse cx="600" cy="218" rx="490" ry="95"
-             fill="url(#horizon)" class="ambient"/>
-
-    <rect width="1200" height="225" fill="url(#stars)"/>
-
-    <!-- Additional star depth -->
-    <g opacity=".4" transform="translate(43 19) scale(.73)">
-      <rect width="1650" height="280" fill="url(#stars)"/>
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 02. TWINKLING PIXEL STARS                         -->
-    <!-- ================================================= -->
-
-    <g filter="url(#softGlow)">
-      <g class="twinkle-a">
-        <use xlink:href="#star" x="47" y="45"/>
-        <use xlink:href="#diamond" x="258" y="67"/>
-        <use xlink:href="#star" x="367" y="119"/>
-        <use xlink:href="#diamond" x="806" y="35"/>
-        <use xlink:href="#star" x="898" y="91"/>
-        <use xlink:href="#star" x="1151" y="42"/>
-      </g>
-
-      <g class="twinkle-b">
-        <use xlink:href="#diamond" x="98" y="142"/>
-        <use xlink:href="#star" x="210" y="31"/>
-        <use xlink:href="#diamond" x="324" y="41"/>
-        <use xlink:href="#star" x="742" y="22"/>
-        <use xlink:href="#diamond" x="942" y="150"/>
-        <use xlink:href="#star" x="1170" y="132"/>
-      </g>
-
-      <g class="twinkle-c">
-        <use xlink:href="#star" x="29" y="112"/>
-        <use xlink:href="#diamond" x="231" y="127"/>
-        <use xlink:href="#star" x="429" y="27"/>
-        <use xlink:href="#diamond" x="848" y="130"/>
-        <use xlink:href="#star" x="939" y="30"/>
-        <use xlink:href="#diamond" x="1110" y="162"/>
-      </g>
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 03. SHOOTING STARS                                -->
-    <!-- ================================================= -->
-
-    <g transform="translate(405 -20)">
-      <g class="meteor-a" opacity="0">
-        <path d="M0 0 L110-55"
-              stroke="url(#meteor)" stroke-width="1.8"
-              stroke-linecap="round"/>
-        <circle r="2" fill="#ffffff" filter="url(#softGlow)"/>
-      </g>
-    </g>
-
-    <g transform="translate(995 -12)">
-      <g class="meteor-b" opacity="0">
-        <path d="M0 0 L85-42.5"
-              stroke="url(#meteor)" stroke-width="1.5"
-              stroke-linecap="round"/>
-        <circle r="1.8" fill="#ffffff" filter="url(#softGlow)"/>
-      </g>
-    </g>
-
-    <g transform="translate(1230 15)">
-      <g class="meteor-c" opacity="0">
-        <path d="M0 0 L100-50"
-              stroke="url(#meteor)" stroke-width="1.5"/>
-        <circle r="2" fill="#b9eaff" filter="url(#softGlow)"/>
-      </g>
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 04. CONSTELLATIONS                                -->
-    <!-- ================================================= -->
-
-    <g stroke="#92aaff" stroke-width=".8" fill="none"
-       opacity=".3">
-      <path d="M31 76 L70 57 L103 73 L118 41 L155 28"/>
-      <path d="M70 57 L62 26"/>
-      <path d="M826 61 L859 40 L894 55 L914 28"/>
-      <path d="M859 40 L865 12"/>
-    </g>
-
-    <g fill="#abc3ff" class="twinkle-b">
-      <circle cx="31" cy="76" r="1.8"/>
-      <circle cx="70" cy="57" r="2.2"/>
-      <circle cx="103" cy="73" r="1.5"/>
-      <circle cx="118" cy="41" r="1.8"/>
-      <circle cx="155" cy="28" r="1.5"/>
-      <circle cx="62" cy="26" r="1.8"/>
-      <circle cx="826" cy="61" r="1.6"/>
-      <circle cx="859" cy="40" r="2"/>
-      <circle cx="894" cy="55" r="1.8"/>
-      <circle cx="914" cy="28" r="1.5"/>
-      <circle cx="865" cy="12" r="1.4"/>
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 05. FLOATING SATURN                               -->
-    <!-- ================================================= -->
-
-    <g transform="translate(1041 94)">
-      <g class="planet-float">
-
-        <circle r="100" fill="url(#planetAura)"/>
-
-        <!-- Outer orbital path -->
-        <g transform="rotate(-19)">
-          <ellipse rx="116" ry="33"
-                   fill="none"
-                   stroke="#899cff"
-                   stroke-width=".8"
-                   stroke-dasharray="3 7"
-                   opacity=".42"
-                   class="orbit"/>
-
-          <!-- Rear planetary rings -->
-          <ellipse rx="92" ry="17" fill="none"
-                   stroke="url(#ring)" stroke-width="6"
-                   opacity=".7"/>
-
-          <ellipse rx="102" ry="21" fill="none"
-                   stroke="#aab4ff" stroke-width="1.3"
-                   opacity=".6"/>
-
-          <ellipse rx="83" ry="14" fill="none"
-                   stroke="#788bff" stroke-width="2"
-                   opacity=".65"/>
-        </g>
-
-        <!-- Planet body -->
-        <circle r="49" fill="url(#planet)"/>
-
-        <g clip-path="url(#planetClip)">
-          <g transform="rotate(-19)">
-
-            <path d="M-65-35 Q0-19 65-35"
-                  fill="none" stroke="#c4d0ff"
-                  stroke-width="6" opacity=".32"/>
-
-            <path d="M-65-22 Q0-7 65-22"
-                  fill="none" stroke="#7888ed"
-                  stroke-width="8" opacity=".7"/>
-
-            <path d="M-65-13 Q0 2 65-13"
-                  fill="none" stroke="#c3bfff"
-                  stroke-width="2" opacity=".46"/>
-
-            <path d="M-65-3 Q0 11 65-3"
-                  fill="none" stroke="#454aba"
-                  stroke-width="12" opacity=".48"/>
-
-            <path d="M-65 12 Q0 28 65 12"
-                  fill="none" stroke="#a68cff"
-                  stroke-width="5" opacity=".5"/>
-
-            <path d="M-65 25 Q0 39 65 25"
-                  fill="none" stroke="#7780ed"
-                  stroke-width="8" opacity=".35"/>
-
-            <path d="M-65 36 Q0 50 65 36"
-                  fill="none" stroke="#b1a5ff"
-                  stroke-width="2" opacity=".4"/>
-          </g>
-
-          <circle r="49" fill="url(#planetShadow)"/>
-        </g>
-
-        <circle r="49" fill="none"
-                stroke="#a9bbff" stroke-width="1"
-                opacity=".4"/>
-
-        <!-- Atmospheric rim -->
-        <path d="M-47-13 A49 49 0 0 1 18-45"
-              fill="none" stroke="#d1e3ff"
-              stroke-width="2" opacity=".8"
-              filter="url(#softGlow)"/>
-
-        <!-- Front planetary rings -->
-        <g transform="rotate(-19)">
-          <path d="M-92 0 A92 17 0 0 0 92 0"
-                fill="none" stroke="url(#ring)"
-                stroke-width="6" opacity=".96"/>
-
-          <path d="M-102 0 A102 21 0 0 0 102 0"
-                fill="none" stroke="#c7caff"
-                stroke-width="1.4" opacity=".8"/>
-
-          <path d="M-83 0 A83 14 0 0 0 83 0"
-                fill="none" stroke="#a1acff"
-                stroke-width="2" opacity=".75"/>
-
-          <path d="M-92 0 A92 17 0 0 0 92 0"
-                fill="none" stroke="#ffffff"
-                stroke-width="1.8"
-                stroke-dasharray="8 152"
-                opacity=".8"
-                class="orbit"/>
-        </g>
-
-        <!-- Mini moon -->
-        <g transform="translate(69 -48)">
-          <circle r="11" fill="#7585ee" opacity=".25"
-                  filter="url(#softGlow)"/>
-          <circle r="7" fill="url(#planet)"/>
-          <circle cx="-2" cy="-2" r="1.4"
-                  fill="#d0d7ff" opacity=".65"/>
-          <circle cx="2" cy="2" r="2"
-                  fill="#374188" opacity=".65"/>
-        </g>
-
-        <!-- Orbital satellite -->
-        <circle r="2.5" fill="#c5f2ff" filter="url(#softGlow)">
-          <animateMotion
-            dur="18s"
-            repeatCount="indefinite"
-            path="M-109 38
-                  C-130 14 75-71 109-38
-                  C130-14-75 71-109 38Z"/>
-        </circle>
-
-      </g>
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 06. PIXEL ART ROCKET                              -->
-    <!-- ================================================= -->
-
-    <g transform="translate(153 94)">
-      <g class="rocket-float">
-
-        <!-- Engine particles -->
-        <g fill="#85d9ff">
-          <rect x="-62" y="59" width="3" height="3"
-                class="twinkle-a"/>
-          <rect x="-76" y="76" width="2" height="2"
-                class="twinkle-b"/>
-          <rect x="-55" y="75" width="3" height="3"
-                class="twinkle-c"/>
-          <rect x="-87" y="85" width="2" height="2"
-                class="twinkle-a"/>
-          <rect x="-70" y="94" width="2" height="2"
-                class="twinkle-c"/>
-          <rect x="-96" y="101" width="2" height="2"
-                class="twinkle-b"/>
-        </g>
-
-        <g transform="rotate(42) scale(1.05)">
-
-          <!-- Engine glow -->
-          <ellipse cx="0" cy="47" rx="15" ry="26"
-                   fill="#4a9fff" opacity=".55"
-                   filter="url(#largeGlow)"/>
-
-          <!-- Animated pixel exhaust -->
-          <g class="engine">
-            <path d="
-              M-9 29 H9 V39 H7 V47 H4 V55
-              H2 V63 H-2 V55 H-4 V47 H-7 V39 H-9Z"
-              fill="#526fff"/>
-
-            <path d="
-              M-6 29 H6 V39 H4 V46 H2 V54
-              H-2 V46 H-4 V39 H-6Z"
-              fill="#62dcff"/>
-
-            <path d="
-              M-3 29 H3 V37 H2 V43 H-2 V37 H-3Z"
-              fill="#f2ffff"/>
-          </g>
-
-          <!-- Rocket outline -->
-          <path d="
-            M-3-42 H3 V-36 H7 V-30 H11
-            V-23 H14 V-15 H17 V4
-            H21 V9 H25 V15 H28 V30
-            H18 V26 H13 V29 H10 V34
-            H-10 V29 H-13 V26 H-18 V30
-            H-28 V15 H-25 V9 H-21 V4
-            H-17 V-15 H-14 V-23 H-11
-            V-30 H-7 V-36 H-3Z"
-            fill="#070d26"/>
-
-          <!-- Left wing -->
-          <path d="
-            M-14 4 H-18 V9 H-22 V15 H-25
-            V26 H-19 V22 H-14Z"
-            fill="#677cff"/>
-
-          <path d="M-22 15 H-19 V22 H-22Z"
-                fill="#a9bcff"/>
-
-          <!-- Right wing -->
-          <path d="
-            M14 4 H18 V9 H22 V15 H25
-            V26 H19 V22 H14Z"
-            fill="#454ab4"/>
-
-          <path d="M19 15 H22 V22 H19Z"
-                fill="#7c83e8"/>
-
-          <!-- Main body -->
-          <path d="
-            M-4-32 H4 V-27 H8 V-20 H11
-            V-13 H14 V18 H10 V24
-            H-10 V18 H-14 V-13 H-11
-            V-20 H-8 V-27 H-4Z"
-            fill="#e6edff"/>
-
-          <!-- Body shadow -->
-          <path d="
-            M6-25 H8 V-20 H11 V-13 H14
-            V18 H10 V24 H5 V17 H8
-            V-12 H6Z"
-            fill="#8799cd"/>
-
-          <!-- Body highlight -->
-          <path d="M-11-10 H-7 V15 H-11Z"
-                fill="#ffffff"/>
-
-          <!-- Rocket nose -->
-          <path d="
-            M-2-39 H2 V-33 H5 V-28
-            H8 V-22 H-8 V-28 H-5 V-33 H-2Z"
-            fill="#788aff"/>
-
-          <path d="M-2-37 H1 V-30 H-2Z"
-                fill="#c8e1ff"/>
-
-          <!-- Window -->
-          <path d="
-            M-5-14 H5 V-11 H8 V-1
-            H5 V2 H-5 V-1 H-8 V-11 H-5Z"
-            fill="#111d4c"/>
-
-          <path d="
-            M-4-11 H4 V-8 H5 V-3
-            H3 V-1 H-3 V-3 H-5 V-8 H-4Z"
-            fill="#49c9ff"/>
-
-          <rect x="-3" y="-9" width="4" height="3"
-                fill="#dcffff"/>
-
-          <rect x="1" y="-5" width="3" height="3"
-                fill="#4381e0"/>
-
-          <!-- Rocket detailing -->
-          <rect x="-9" y="9" width="18" height="4"
-                fill="#7085ed"/>
-
-          <rect x="-5" y="15" width="10" height="3"
-                fill="#6072bd"/>
-
-          <!-- Engine nozzle -->
-          <path d="M-9 24 H9 V29 H7 V31 H-7 V29 H-9Z"
-                fill="#4c5989"/>
-
-          <rect x="-6" y="27" width="12" height="2"
-                fill="#a0c5ff"/>
-
-        </g>
-      </g>
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 07. DISTANT PIXEL MOUNTAINS                       -->
-    <!-- ================================================= -->
-
-    <g shape-rendering="crispEdges">
-
-      <!-- Distant mountain silhouette -->
-      <path d="
-        M0 183 H24 V175 H46 V167 H67 V175 H85
-        V181 H106 V188 H129 V182 H149 V176 H170
-        V184 H188 V190 H211 V195 H229 V185 H248
-        V179 H267 V187 H284 V194 H309 V200 H332
-        V190 H352 V183 H370 V190 H386 V197 H409
-        V202 H430 V197 H450 V190 H469 V198 H490
-        V205 H517 V201 H538 V208 H566 V211 H595
-        V215 H626 V209 H650 V205 H675 V200 H695
-        V194 H714 V200 H739 V205 H762 V197 H785
-        V188 H806 V181 H825 V188 H846 V196 H866
-        V190 H881 V183 H901 V175 H917 V182 H936
-        V190 H956 V195 H978 V186 H995 V178 H1014
-        V170 H1032 V178 H1050 V185 H1070 V177 H1088
-        V167 H1107 V159 H1124 V167 H1141 V177 H1163
-        V183 H1181 V176 H1200 V260 H0Z"
-        fill="url(#mountainBack)" opacity=".8"/>
-
-      <!-- Mountain highlights -->
-      <path d="
-        M229 185 H248 V179 H267 V187 H284
-        M332 190 H352 V183 H370 V190 H386
-        M785 188 H806 V181 H825 V188 H846
-        M881 183 H901 V175 H917 V182 H936
-        M1088 167 H1107 V159 H1124 V167 H1141"
-        stroke="#8786dc" stroke-width="2"
-        fill="none" opacity=".45"/>
-
-      <!-- Middle mountain range -->
-      <path d="
-        M0 165 H19 V172 H36 V180 H52 V188
-        H74 V194 H95 V202 H118 V194 H138 V187
-        H157 V194 H179 V202 H205 V209 H225 V204
-        H247 V198 H264 V192 H283 V199 H305 V207
-        H325 V213 H350 V207 H375 V201 H393 V207
-        H412 V213 H436 V218 H467 V221 H735 V218
-        H761 V211 H780 V205 H798 V198 H820 V204
-        H843 V210 H864 V205 H885 V198 H905 V193
-        H925 V200 H946 V208 H969 V202 H990 V194
-        H1008 V186 H1028 V194 H1047 V200 H1068 V191
-        H1085 V184 H1103 V177 H1123 V184 H1141
-        V190 H1160 V181 H1180 V173 H1200 V260 H0Z"
-        fill="url(#mountainFront)"/>
-
-      <!-- Glowing horizon -->
-      <rect x="340" y="216" width="520" height="2"
-            fill="url(#reflection)" opacity=".9"/>
-
-      <!-- Lake -->
-      <rect y="218" width="1200" height="42"
-            fill="url(#lake)"/>
-
-      <ellipse cx="600" cy="219" rx="270" ry="23"
-               fill="url(#horizon)" opacity=".5"/>
-
-      <!-- Animated pixel lake reflections -->
-      <g class="water-a">
-        <rect x="449" y="221" width="302" height="2"
-              fill="url(#reflection)"/>
-        <rect x="489" y="227" width="210" height="2"
-              fill="url(#reflection)"/>
-        <rect x="522" y="234" width="144" height="2"
-              fill="url(#reflection)"/>
-        <rect x="550" y="241" width="98" height="2"
-              fill="url(#reflection)"/>
-        <rect x="568" y="249" width="68" height="2"
-              fill="url(#reflection)"/>
-      </g>
-
-      <g class="water-b" fill="#869cff">
-        <rect x="357" y="225" width="41" height="1"/>
-        <rect x="415" y="236" width="61" height="1"/>
-        <rect x="488" y="244" width="30" height="1"/>
-        <rect x="544" y="230" width="42" height="1"/>
-        <rect x="615" y="238" width="37" height="1"/>
-        <rect x="673" y="226" width="45" height="1"/>
-        <rect x="748" y="233" width="56" height="1"/>
-        <rect x="809" y="225" width="38" height="1"/>
-        <rect x="703" y="248" width="35" height="1"/>
-      </g>
-
-      <!-- Left shore -->
-      <path d="
-        M0 201 H36 V206 H82 V210 H127 V215
-        H168 V220 H210 V224 H256 V229 H306
-        V233 H359 V238 H405 V244 H453 V250
-        H500 V256 H535 V260 H0Z"
-        fill="#0a102b"/>
-
-      <!-- Right shore -->
-      <path d="
-        M1200 196 H1160 V202 H1110 V207 H1072
-        V212 H1028 V217 H991 V221 H955 V226
-        H913 V230 H874 V235 H821 V241 H777
-        V246 H732 V252 H690 V257 H660 V260 H1200Z"
-        fill="#0a102b"/>
-
-      <!-- Distant pine trees -->
-      <g color="#101735">
-        <use xlink:href="#tree" transform="translate(34 175) scale(1.1)"/>
-        <use xlink:href="#tree" transform="translate(61 181) scale(.95)"/>
-        <use xlink:href="#tree" transform="translate(83 176) scale(1.2)"/>
-        <use xlink:href="#tree" transform="translate(105 191) scale(.8)"/>
-        <use xlink:href="#tree" transform="translate(129 184) scale(1.1)"/>
-        <use xlink:href="#tree" transform="translate(163 193) scale(.9)"/>
-        <use xlink:href="#tree" transform="translate(189 198) scale(.8)"/>
-        <use xlink:href="#tree" transform="translate(218 200) scale(.8)"/>
-        <use xlink:href="#tree" transform="translate(245 203) scale(.85)"/>
-        <use xlink:href="#tree" transform="translate(275 211) scale(.65)"/>
-        <use xlink:href="#tree" transform="translate(315 214) scale(.7)"/>
-
-        <use xlink:href="#tree" transform="translate(891 210) scale(.75)"/>
-        <use xlink:href="#tree" transform="translate(922 202) scale(.85)"/>
-        <use xlink:href="#tree" transform="translate(956 198) scale(.9)"/>
-        <use xlink:href="#tree" transform="translate(979 191) scale(1.1)"/>
-        <use xlink:href="#tree" transform="translate(1002 194) scale(.9)"/>
-        <use xlink:href="#tree" transform="translate(1034 180) scale(1.2)"/>
-        <use xlink:href="#tree" transform="translate(1060 182) scale(1)"/>
-        <use xlink:href="#tree" transform="translate(1080 176) scale(1.1)"/>
-        <use xlink:href="#tree" transform="translate(1114 169) scale(1.25)"/>
-        <use xlink:href="#tree" transform="translate(1145 177) scale(1)"/>
-        <use xlink:href="#tree" transform="translate(1172 165) scale(1.25)"/>
-      </g>
-
-      <!-- Foreground terrain -->
-      <path d="
-        M0 219 H49 V224 H93 V228 H137 V233
-        H185 V237 H230 V243 H285 V248 H348
-        V253 H410 V257 H460 V260 H0Z"
-        fill="#050918"/>
-
-      <path d="
-        M1200 214 H1150 V220 H1104 V225 H1062
-        V230 H1017 V235 H970 V240 H925 V245
-        H869 V250 H810 V255 H750 V260 H1200Z"
-        fill="#050918"/>
-
-      <!-- Foreground pixel forest -->
-      <g color="#050918">
-        <use xlink:href="#tree" transform="translate(9 152) scale(2.1)"/>
-        <use xlink:href="#tree" transform="translate(35 179) scale(1.5)"/>
-        <use xlink:href="#tree" transform="translate(58 165) scale(1.9)"/>
-        <use xlink:href="#tree" transform="translate(84 188) scale(1.3)"/>
-        <use xlink:href="#tree" transform="translate(107 180) scale(1.6)"/>
-        <use xlink:href="#tree" transform="translate(139 194) scale(1.3)"/>
-        <use xlink:href="#tree" transform="translate(163 186) scale(1.55)"/>
-        <use xlink:href="#tree" transform="translate(196 205) scale(1.1)"/>
-        <use xlink:href="#tree" transform="translate(221 197) scale(1.4)"/>
-        <use xlink:href="#tree" transform="translate(249 214) scale(.95)"/>
-        <use xlink:href="#tree" transform="translate(278 209) scale(1.15)"/>
-        <use xlink:href="#tree" transform="translate(310 221) scale(.9)"/>
-        <use xlink:href="#tree" transform="translate(340 228) scale(.8)"/>
-
-        <use xlink:href="#tree" transform="translate(866 222) scale(.9)"/>
-        <use xlink:href="#tree" transform="translate(896 210) scale(1.2)"/>
-        <use xlink:href="#tree" transform="translate(925 215) scale(.95)"/>
-        <use xlink:href="#tree" transform="translate(954 199) scale(1.35)"/>
-        <use xlink:href="#tree" transform="translate(989 204) scale(1.1)"/>
-        <use xlink:href="#tree" transform="translate(1016 189) scale(1.5)"/>
-        <use xlink:href="#tree" transform="translate(1047 195) scale(1.2)"/>
-        <use xlink:href="#tree" transform="translate(1073 177) scale(1.65)"/>
-        <use xlink:href="#tree" transform="translate(1105 184) scale(1.4)"/>
-        <use xlink:href="#tree" transform="translate(1132 161) scale(1.9)"/>
-        <use xlink:href="#tree" transform="translate(1160 177) scale(1.5)"/>
-        <use xlink:href="#tree" transform="translate(1191 147) scale(2.2)"/>
-      </g>
-
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 08. FLOATING FIREFLIES                            -->
-    <!-- ================================================= -->
-
-    <g fill="#8eeaff" filter="url(#softGlow)">
-      <circle cx="104" cy="207" r="1.5" class="twinkle-a"/>
-      <circle cx="187" cy="220" r="1.8" class="twinkle-b"/>
-      <circle cx="258" cy="202" r="1.4" class="twinkle-c"/>
-      <circle cx="331" cy="222" r="1.5" class="twinkle-a"/>
-      <circle cx="842" cy="216" r="1.5" class="twinkle-b"/>
-      <circle cx="933" cy="203" r="1.8" class="twinkle-c"/>
-      <circle cx="1031" cy="216" r="1.5" class="twinkle-a"/>
-      <circle cx="1136" cy="192" r="1.5" class="twinkle-b"/>
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 09. DEVELOPER CODE EMBLEM                         -->
-    <!-- ================================================= -->
-
-    <g class="code-icon">
-
-      <rect x="444" y="43" width="112" height="1"
-            fill="url(#leftLine)"/>
-
-      <rect x="644" y="43" width="112" height="1"
-            fill="url(#rightLine)"/>
-
-      <g fill="#91bcff">
-        <path d="M560 40 L564 44 L560 48 L556 44Z"/>
-        <path d="M640 40 L644 44 L640 48 L636 44Z"/>
-      </g>
-
-      <g transform="translate(600 44)"
-         fill="none"
-         stroke="url(#accent)"
-         stroke-width="2.6"
-         stroke-linecap="round"
-         stroke-linejoin="round"
-         filter="url(#softGlow)">
-
-        <path d="M-10-7 L-18 0 L-10 7"/>
-        <path d="M4-10 L-4 10"/>
-        <path d="M10-7 L18 0 L10 7"/>
-      </g>
-
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 10. MAIN TYPOGRAPHY                               -->
-    <!-- ================================================= -->
-
-    <g class="desktop-copy" text-anchor="middle">
-
-      <!-- Subtle dimensional shadow -->
-      <text x="600" y="123"
-            class="name"
-            fill="#253575"
-            opacity=".9">
-        Yash Desai
-      </text>
-
-      <!-- Name -->
-      <text x="600" y="120"
-            class="name"
-            fill="url(#nameGradient)"
-            filter="url(#nameGlow)">
-        Yash Desai
-      </text>
-
-      <!-- Animated terminal cursor -->
-      <rect x="770" y="113"
-            width="23" height="5" rx="1"
-            fill="#78dcff"
-            filter="url(#softGlow)"
-            class="cursor"/>
-
-      <!-- Professional subtitle -->
-      <text x="600" y="162"
-            class="subtitle"
-            fill="#dce5ff">
-        <tspan>Computer Engineering Student</tspan>
-        <tspan fill="#82a6ff"> &#160;•&#160; </tspan>
-        <tspan>Developer</tspan>
-        <tspan fill="#82a6ff"> &#160;•&#160; </tspan>
-        <tspan>Problem Solver</tspan>
-      </text>
-
-      <!-- Decorative bottom separator -->
-      <rect x="495" y="184" width="87" height="1"
-            fill="url(#leftLine)" opacity=".6"/>
-
-      <rect x="618" y="184" width="87" height="1"
-            fill="url(#rightLine)" opacity=".6"/>
-
-      <g transform="translate(600 184)"
-         filter="url(#softGlow)">
-        <use xlink:href="#diamond" class="twinkle-a"/>
-        <rect x="-12" y="-1" width="2" height="2"
-              fill="#91aaff"/>
-        <rect x="10" y="-1" width="2" height="2"
-              fill="#91aaff"/>
-      </g>
-
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 11. MOBILE TYPOGRAPHY                             -->
-    <!-- ================================================= -->
-
-    <g class="mobile-copy"
-       text-anchor="middle"
-       font-family="Segoe UI, Arial, Helvetica, sans-serif">
-
-      <text x="600" y="105"
-            font-size="83"
-            font-weight="800"
-            letter-spacing="-2"
-            fill="url(#nameGradient)"
-            filter="url(#nameGlow)">
-        Yash Desai
-      </text>
-
-      <text x="600" y="151"
-            font-size="34"
-            font-weight="500"
-            fill="#e0e9ff">
-        Computer Engineering Student
-      </text>
-
-      <text x="600" y="192"
-            font-size="32"
-            font-weight="500"
-            fill="#d1ddff">
-        Developer
-        <tspan fill="#8cbaff"> • </tspan>
-        Problem Solver
-      </text>
-
-    </g>
-
-    <!-- ================================================= -->
-    <!-- 12. SUBTLE COSMIC BORDER                          -->
-    <!-- ================================================= -->
-
-    <rect x=".75" y=".75"
-          width="1198.5" height="258.5"
-          rx="15"
-          fill="none"
-          stroke="#7084e5"
-          stroke-width="1.5"
-          opacity=".28"/>
-
-  </g>
-
-</svg>
-image(20261220-072207).webp
-lets change the footer also <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 105" width="100%">
-  <defs>
-    <linearGradient id="footer-grad-main" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="28%" stop-color="#22305E" />
-      <stop offset="50%" stop-color="#334480" />
-      <stop offset="72%" stop-color="#22305E" />
-      <stop offset="100%" stop-color="#0d1117" />
-    </linearGradient>
-    <linearGradient id="footer-grad-glow" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" stop-opacity="0.2" />
-      <stop offset="50%" stop-color="#8DA2FF" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.2" />
-    </linearGradient>
-  </defs>
-
-  <!-- Layer 1: Translucent upper glow wave (opacity 0.38) -->
-  <path fill="url(#footer-grad-glow)" opacity="0.38" d="M0,105 L854,105 L854,38 C690,5 510,68 340,32 C190,4 85,28 0,44 Z">
-    <animate attributeName="d" dur="14s" repeatCount="indefinite"
-      values="M0,105 L854,105 L854,38 C690,5 510,68 340,32 C190,4 85,28 0,44 Z;
-              M0,105 L854,105 L854,24 C670,62 490,6 310,42 C165,70 75,18 0,30 Z;
-              M0,105 L854,105 L854,38 C690,5 510,68 340,32 C190,4 85,28 0,44 Z" />
-  </path>
-
-  <!-- Layer 2: Mid counter-wave layer (opacity 0.62) -->
-  <path fill="url(#footer-grad-main)" opacity="0.62" d="M0,105 L854,105 L854,30 C660,65 480,10 295,40 C155,64 65,20 0,36 Z">
-    <animate attributeName="d" dur="11s" repeatCount="indefinite"
-      values="M0,105 L854,105 L854,30 C660,65 480,10 295,40 C155,64 65,20 0,36 Z;
-              M0,105 L854,105 L854,46 C680,12 500,64 320,26 C170,4 80,48 0,46 Z;
-              M0,105 L854,105 L854,30 C660,65 480,10 295,40 C155,64 65,20 0,36 Z" />
-  </path>
-
-  <!-- Layer 3: Primary sculpted foreground wave (opacity 0.92) -->
-  <path fill="url(#footer-grad-main)" opacity="0.92" d="M0,105 L854,105 L854,44 C705,12 525,70 355,36 C205,10 95,34 0,50 Z">
-    <animate attributeName="d" dur="9s" repeatCount="indefinite"
-      values="M0,105 L854,105 L854,44 C705,12 525,70 355,36 C205,10 95,34 0,50 Z;
-              M0,105 L854,105 L854,32 C685,66 505,14 325,48 C175,74 85,26 0,38 Z;
-              M0,105 L854,105 L854,44 C705,12 525,70 355,36 C205,10 95,34 0,50 Z" />
-  </path>
-</svg>
-Image generated by the assistant
-
-Pasted text(8).txt
-Document
-just make the orbit lines llittle less visible
-Reduced all eight orbit lines from 50% to 38% opacity. Everything else remains unchanged.
-
-
-galaxy(1).svg
-just give me code for this
 <svg xmlns="http://www.w3.org/2000/svg"
      xmlns:xlink="http://www.w3.org/1999/xlink"
      width="900"
      height="440"
      viewBox="0 0 900 440"
      role="img"
-     aria-labelledby="t d">
+     aria-labelledby="title description">
 
-  <title id="t">Galactic telemetry: Yash Desai's projects in orbit</title>
+  <title id="title">Yash Desai Repository Galaxy</title>
 
-  <desc id="d">
-    A pixel-art solar system with Yash Desai at the center as the sun
-    and eight projects orbiting on visible rings: PersonaAI, Justice Route,
-    YOG Security, Conduit, VikasSetu, Lost&amp;Found, Explorush.in and AuraKart.
+  <desc id="description">
+    An animated pixel-art galaxy featuring Yash Desai and eight
+    orbiting software development projects.
   </desc>
 
   <defs>
 
-    <!-- BACKGROUND GRADIENT -->
+    <!-- Background -->
+
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#030510"/>
-      <stop offset=".45" stop-color="#090f29"/>
-      <stop offset=".8" stop-color="#151e50"/>
-      <stop offset="1" stop-color="#2c2a70"/>
+      <stop offset="0%" stop-color="#030510"/>
+      <stop offset="45%" stop-color="#090f29"/>
+      <stop offset="80%" stop-color="#151e50"/>
+      <stop offset="100%" stop-color="#2c2a70"/>
     </linearGradient>
 
-    <!-- PURPLE NEBULA -->
-    <radialGradient id="neb1">
-      <stop offset="0" stop-color="#a855f7" stop-opacity=".26"/>
-      <stop offset="1" stop-color="#5926bc" stop-opacity="0"/>
+    <!-- Purple nebula -->
+
+    <radialGradient id="purpleNebula">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity=".26"/>
+      <stop offset="100%" stop-color="#5926bc" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- BLUE NEBULA -->
-    <radialGradient id="neb2">
-      <stop offset="0" stop-color="#526dff" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#182260" stop-opacity="0"/>
+    <!-- Blue nebula -->
+
+    <radialGradient id="blueNebula">
+      <stop offset="0%" stop-color="#526dff" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#182260" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- SUN GLOW -->
+    <!-- Central sun -->
+
     <radialGradient id="sun">
-      <stop offset="0" stop-color="#fff4d6" stop-opacity=".95"/>
-      <stop offset=".3" stop-color="#ffc98a" stop-opacity=".55"/>
-      <stop offset=".6" stop-color="#e9adff" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#9980ff" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity=".95"/>
+      <stop offset="30%" stop-color="#ffc98a" stop-opacity=".55"/>
+      <stop offset="60%" stop-color="#e9adff" stop-opacity=".22"/>
+      <stop offset="100%" stop-color="#9980ff" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- GLOW FILTER -->
+    <!-- Glow effect -->
+
     <filter id="glow"
-            x="-100%" y="-100%"
-            width="300%" height="300%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
+            x="-100%"
+            y="-100%"
+            width="300%"
+            height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
       <feMerge>
-        <feMergeNode in="b"/>
+        <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
 
-    <!-- ROUNDED CORNERS -->
-    <clipPath id="clip">
+    <!-- Shooting star gradient -->
+
+    <linearGradient id="meteorGradient">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="25%" stop-color="#9fe9ff" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#718aff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Rounded container -->
+
+    <clipPath id="container">
       <rect width="900" height="440" rx="16"/>
     </clipPath>
 
-    <!-- PIXEL STAR -->
-    <path id="sp"
-          d="M-1-4H1V-1H4V1H1V4H-1V1H-4V-1H-1Z"
-          fill="#dceaff"/>
+    <!-- Pixel star -->
 
-    <!-- PIXEL PLANET -->
-    <g id="pl">
+    <g id="pixelStar">
+      <path d="M-1-4H1V-1H4V1H1V4H-1V1H-4V-1H-1Z"
+            fill="#dceaff"/>
+      <rect x="-1" y="-1"
+            width="2" height="2"
+            fill="#ffffff"/>
+    </g>
+
+    <!-- Pixel planet -->
+
+    <g id="pixelPlanet">
       <path d="M-3-5h6v2h2v6h-2v2h-6v-2h-2v-6h2z"
             fill="currentColor"/>
 
       <rect x="-3" y="-3"
             width="2" height="2"
-            fill="#fff" opacity=".65"/>
+            fill="#ffffff"
+            opacity=".65"/>
 
       <path d="M1 1h2v2h-2z"
-            fill="#000" opacity=".25"/>
+            fill="#000000"
+            opacity=".25"/>
     </g>
 
-    <!-- ANIMATIONS -->
+    <!-- Background star pattern -->
+
+    <pattern id="stars"
+             width="217"
+             height="143"
+             patternUnits="userSpaceOnUse">
+
+      <g fill="#d5e2ff" opacity=".55">
+        <rect x="12" y="18" width="2" height="2"/>
+        <rect x="32" y="85" width="1" height="1"/>
+        <rect x="48" y="42" width="2" height="2"/>
+        <rect x="67" y="121" width="1.5" height="1.5"/>
+        <rect x="82" y="12" width="1" height="1"/>
+        <rect x="103" y="57" width="2" height="2"/>
+        <rect x="126" y="90" width="1" height="1"/>
+        <rect x="148" y="26" width="1.5" height="1.5"/>
+        <rect x="164" y="116" width="2" height="2"/>
+        <rect x="185" y="47" width="1" height="1"/>
+        <rect x="203" y="102" width="1.5" height="1.5"/>
+        <rect x="210" y="9" width="1" height="1"/>
+        <rect x="57" y="69" width="1" height="1"/>
+        <rect x="117" y="136" width="2" height="2"/>
+        <rect x="176" y="78" width="1.5" height="1.5"/>
+      </g>
+
+      <g fill="#8da2ff" opacity=".6">
+        <rect x="22" y="56" width="1" height="1"/>
+        <rect x="73" y="93" width="1.5" height="1.5"/>
+        <rect x="138" y="65" width="1" height="1"/>
+        <rect x="196" y="131" width="1.5" height="1.5"/>
+        <rect x="94" y="105" width="1" height="1"/>
+      </g>
+
+    </pattern>
+
+    <!-- CSS animations -->
+
     <style>
-      .tw0 {
-        animation: tw 3s ease-in-out infinite;
-      }
-
-      .tw1 {
-        animation: tw 4.5s ease-in-out infinite reverse;
-      }
-
-      .tw2 {
-        animation: tw 2.6s ease-in-out infinite -1.3s;
-      }
-
-      @keyframes tw {
-        0%, 100% {
-          opacity: .2;
-        }
-
-        50% {
-          opacity: 1;
-        }
-      }
-
       .mono {
         font-family: 'SFMono-Regular', Consolas,
                      'Liberation Mono', Menlo,
                      'Courier New', monospace;
       }
 
+      .twinkle1 {
+        animation: twinkle 3s ease-in-out infinite;
+      }
+
+      .twinkle2 {
+        animation: twinkle 4.5s ease-in-out infinite reverse;
+      }
+
+      .twinkle3 {
+        animation: twinkle 2.6s ease-in-out infinite;
+        animation-delay: -1.3s;
+      }
+
+      .ambient {
+        animation: ambientGlow 9s ease-in-out infinite;
+      }
+
+      .live {
+        animation: livePulse 2s ease-in-out infinite;
+      }
+
+      @keyframes twinkle {
+        0%, 100% {
+          opacity: .2;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes ambientGlow {
+        0%, 100% {
+          opacity: .75;
+        }
+        50% {
+          opacity: 1;
+        }
+      }
+
+      @keyframes livePulse {
+        0%, 100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: .3;
+        }
+      }
+
       @media (prefers-reduced-motion: reduce) {
-        * {
-          animation: none !important;
+        .twinkle1,
+        .twinkle2,
+        .twinkle3,
+        .ambient,
+        .live {
+          animation: none;
         }
       }
     </style>
 
   </defs>
 
-  <g clip-path="url(#clip)">
+  <g clip-path="url(#container)">
 
-    <!-- ======================================== -->
-    <!-- 01. COSMIC BACKGROUND                    -->
-    <!-- ======================================== -->
+    <!-- ====================================== -->
+    <!-- 01. COSMIC BACKGROUND                  -->
+    <!-- ====================================== -->
 
     <rect width="900"
           height="440"
           fill="url(#sky)"/>
 
-    <ellipse cx="450" cy="228"
-             rx="400" ry="150"
+    <ellipse cx="450"
+             cy="228"
+             rx="400"
+             ry="150"
              transform="rotate(-8 450 228)"
-             fill="url(#neb1)"/>
+             fill="url(#purpleNebula)"
+             class="ambient"/>
 
-    <ellipse cx="450" cy="226"
-             rx="260" ry="90"
+    <ellipse cx="450"
+             cy="226"
+             rx="260"
+             ry="90"
              transform="rotate(-8 450 228)"
-             fill="url(#neb2)"/>
+             fill="url(#blueNebula)"/>
 
-    <!-- ======================================== -->
-    <!-- 02. BACKGROUND STARS                     -->
-    <!-- ======================================== -->
+    <!-- Background stars -->
 
-    <path fill="#d5e2ff"
-          opacity=".55"
-          shape-rendering="crispEdges"
-          d="
-          M232 374h2v2h-2z M430 340h2v2h-2z
-          M320 92h2v2h-2z M480 354h2v2h-2z
-          M160 344h2v2h-2z M822 350h2v2h-2z
-          M736 12h2v2h-2z M564 374h2v2h-2z
-          M52 124h2v2h-2z M246 232h2v2h-2z
-          M382 208h2v2h-2z M694 8h2v2h-2z
-          M56 62h2v2h-2z M118 38h2v2h-2z
-          M870 370h2v2h-2z M84 220h2v2h-2z
-          M288 142h2v2h-2z M318 282h2v2h-2z
-          M526 160h2v2h-2z M176 148h2v2h-2z
-          M118 244h2v2h-2z M640 170h2v2h-2z
-          M78 84h2v2h-2z M338 264h2v2h-2z
-          M700 170h2v2h-2z M716 272h2v2h-2z
-          M390 166h2v2h-2z M446 306h2v2h-2z
-          M380 302h2v2h-2z M416 112h2v2h-2z
-          M482 302h2v2h-2z M72 188h2v2h-2z
-          M384 380h2v2h-2z M836 166h2v2h-2z
-          M802 344h2v2h-2z M240 204h2v2h-2z
-          M116 352h2v2h-2z M594 384h2v2h-2z
-          M708 292h2v2h-2z M656 248h2v2h-2z
-          M100 258h2v2h-2z M12 68h2v2h-2z
-          M692 26h2v2h-2z M90 50h2v2h-2z
-          M786 84h2v2h-2z M28 364h2v2h-2z
-          M116 366h2v2h-2z M604 362h2v2h-2z
-          M850 254h2v2h-2z M714 24h2v2h-2z
-          M686 224h2v2h-2z M640 54h2v2h-2z
-          M670 404h2v2h-2z M62 146h2v2h-2z
-          M506 360h2v2h-2z M222 84h2v2h-2z
-          M228 270h2v2h-2z M674 174h2v2h-2z
-          M332 176h2v2h-2z M318 186h2v2h-2z
-          M82 220h2v2h-2z M868 184h2v2h-2z
-          M668 76h2v2h-2z M618 328h2v2h-2z
-          M604 228h2v2h-2z M436 280h2v2h-2z
-          M802 72h2v2h-2z M92 326h2v2h-2z
-          M818 228h2v2h-2z M400 312h2v2h-2z
-          M172 122h2v2h-2z M184 256h2v2h-2z
-          M286 106h2v2h-2z M618 412h2v2h-2z
-          M270 308h2v2h-2z M374 370h2v2h-2z
-          M524 122h2v2h-2z M200 18h2v2h-2z
-          M432 170h2v2h-2z M160 160h2v2h-2z
-          M292 336h2v2h-2z M134 428h2v2h-2z
-          M432 262h2v2h-2z M422 362h2v2h-2z
-          M734 244h2v2h-2z M434 314h2v2h-2z
-          M766 178h2v2h-2z M656 416h2v2h-2z
-          M422 106h2v2h-2z M216 312h2v2h-2z
-          M606 414h2v2h-2z M762 110h2v2h-2z
-          M176 118h2v2h-2z M174 306h2v2h-2z
-          M766 390h2v2h-2z"/>
+    <rect width="900"
+          height="440"
+          fill="url(#stars)"/>
 
-    <!-- ======================================== -->
-    <!-- 03. TWINKLING STARS                      -->
-    <!-- ======================================== -->
-
-    <g>
-      <use xlink:href="#sp" x="60" y="70" class="tw0"/>
-      <use xlink:href="#sp" x="150" y="375" class="tw1"/>
-      <use xlink:href="#sp" x="250" y="58" class="tw2"/>
-      <use xlink:href="#sp" x="560" y="50" class="tw0"/>
-      <use xlink:href="#sp" x="700" y="402" class="tw1"/>
-      <use xlink:href="#sp" x="820" y="90" class="tw2"/>
-      <use xlink:href="#sp" x="862" y="330" class="tw0"/>
-      <use xlink:href="#sp" x="110" y="210" class="tw1"/>
-      <use xlink:href="#sp" x="380" y="412" class="tw2"/>
-      <use xlink:href="#sp" x="780" y="372" class="tw0"/>
+    <g transform="translate(35 18) scale(.72)" opacity=".35">
+      <rect width="1250"
+            height="620"
+            fill="url(#stars)"/>
     </g>
 
-    <!-- ======================================== -->
-    <!-- 04. SHOOTING STAR                        -->
-    <!-- ======================================== -->
+    <!-- ====================================== -->
+    <!-- 02. TWINKLING PIXEL STARS              -->
+    <!-- ====================================== -->
+
+    <g class="twinkle1">
+      <use xlink:href="#pixelStar" x="60" y="70"/>
+      <use xlink:href="#pixelStar" x="560" y="50"/>
+      <use xlink:href="#pixelStar" x="862" y="330"/>
+      <use xlink:href="#pixelStar" x="780" y="372"/>
+    </g>
+
+    <g class="twinkle2">
+      <use xlink:href="#pixelStar" x="150" y="375"/>
+      <use xlink:href="#pixelStar" x="700" y="402"/>
+      <use xlink:href="#pixelStar" x="110" y="210"/>
+    </g>
+
+    <g class="twinkle3">
+      <use xlink:href="#pixelStar" x="250" y="58"/>
+      <use xlink:href="#pixelStar" x="820" y="90"/>
+      <use xlink:href="#pixelStar" x="380" y="412"/>
+    </g>
+
+    <!-- ====================================== -->
+    <!-- 03. SHOOTING STARS                     -->
+    <!-- ====================================== -->
 
     <g opacity="0">
 
-      <path d="M0 0L-60 -26"
-            stroke="#9fe9ff"
+      <path d="M0 0 L85 -35"
+            stroke="url(#meteorGradient)"
             stroke-width="1.5"
             stroke-linecap="round"/>
 
       <circle r="2"
-              fill="#fff"
+              fill="#ffffff"
               filter="url(#glow)"/>
 
       <animateTransform
@@ -1512,18 +291,46 @@ just give me code for this
       <animate
         attributeName="opacity"
         values="0;0;1;1;0;0"
-        keyTimes="0;.5;.55;.68;.76;1"
+        keyTimes="0;.50;.55;.68;.76;1"
         dur="9s"
         repeatCount="indefinite"/>
 
     </g>
 
+    <g opacity="0">
+
+      <path d="M0 0 L65 -27"
+            stroke="url(#meteorGradient)"
+            stroke-width="1.3"
+            stroke-linecap="round"/>
+
+      <circle r="1.5"
+              fill="#ffffff"
+              filter="url(#glow)"/>
+
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        values="380 15;100 130"
+        dur="14s"
+        repeatCount="indefinite"/>
+
+      <animate
+        attributeName="opacity"
+        values="0;0;1;1;0;0"
+        keyTimes="0;.15;.18;.28;.34;1"
+        dur="14s"
+        repeatCount="indefinite"/>
+
+    </g>
+
+    <!-- ====================================== -->
+    <!-- 04. GALAXY CENTER                      -->
+    <!-- ====================================== -->
+
     <g transform="translate(450 228)">
 
-      <!-- ====================================== -->
-      <!-- 05. SOFTER ORBIT LINES                 -->
-      <!-- Reduced opacity from 0.50 to 0.38      -->
-      <!-- ====================================== -->
+      <!-- Orbit visibility controlled here -->
 
       <g fill="none"
          stroke="#8da2ff"
@@ -1542,83 +349,141 @@ just give me code for this
 
       </g>
 
-      <!-- ====================================== -->
-      <!-- 06. ASTEROID BELT                      -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- 05. PIXEL ASTEROID BELT              -->
+      <!-- ==================================== -->
 
       <path fill="#b9c4ff"
             opacity=".55"
             shape-rendering="crispEdges"
             d="
-            M28 76h2v2h-2z M-190 -22h2v2h-2z
-            M-172 -34h2v2h-2z M112 -84h2v2h-2z
-            M-2 82h2v2h-2z M-240 50h2v2h-2z
-            M108 -82h2v2h-2z M146 46h2v2h-2z
-            M-164 -38h2v2h-2z M-24 -76h2v2h-2z
-            M-124 -56h2v2h-2z M-204 -16h2v2h-2z
-            M-66 88h2v2h-2z M-228 46h2v2h-2z
-            M-58 -72h2v2h-2z M196 -66h2v2h-2z
-            M-178 74h2v2h-2z M206 -60h2v2h-2z
-            M162 -78h2v2h-2z M60 72h2v2h-2z
-            M220 -48h2v2h-2z M-64 86h2v2h-2z
-            M-230 28h2v2h-2z M-208 -12h2v2h-2z
-            M-210 -12h2v2h-2z M202 -62h2v2h-2z
-            M138 -84h2v2h-2z M130 50h2v2h-2z
-            M146 -84h2v2h-2z M-214 -4h2v2h-2z
-            M-64 -70h2v2h-2z M-220 -6h2v2h-2z
-            M-42 86h2v2h-2z M234 -38h2v2h-2z
-            M204 14h2v2h-2z M142 44h2v2h-2z
-            M-52 86h2v2h-2z M220 -10h2v2h-2z
-            M-188 -28h2v2h-2z M-104 86h2v2h-2z
-            M166 -80h2v2h-2z M232 -34h2v2h-2z
-            M-76 88h2v2h-2z M232 -16h2v2h-2z
-            M84 62h2v2h-2z M140 48h2v2h-2z
-            M230 -10h2v2h-2z M220 -52h2v2h-2z
-            M176 -72h2v2h-2z M-236 22h2v2h-2z
-            M-150 -42h2v2h-2z M-174 -30h2v2h-2z
-            M208 -58h2v2h-2z M-54 -72h2v2h-2z
-            M28 76h2v2h-2z M-242 22h2v2h-2z
-            M-230 8h2v2h-2z M-210 -10h2v2h-2z
-            M228 -22h2v2h-2z M216 -2h2v2h-2z
-            M-166 -34h2v2h-2z M-132 84h2v2h-2z
-            M-72 -68h2v2h-2z M220 0h2v2h-2z
-            M-116 -56h2v2h-2z M-220 52h2v2h-2z
-            M-200 -16h2v2h-2z M-80 86h2v2h-2z
-            M-148 80h2v2h-2z M-158 78h2v2h-2z
-            M22 -84h2v2h-2z M-32 -76h2v2h-2z
-            M-76 86h2v2h-2z M28 78h2v2h-2z
-            M98 60h2v2h-2z M196 22h2v2h-2z
-            M-90 84h2v2h-2z M-218 62h2v2h-2z
-            M136 -84h2v2h-2z M-148 -46h2v2h-2z
-            M166 -76h2v2h-2z M178 30h2v2h-2z
-            M-234 18h2v2h-2z M116 -86h2v2h-2z
-            M104 58h2v2h-2z M-160 -42h2v2h-2z
-            M70 -86h2v2h-2z M-50 86h2v2h-2z
-            M52 -84h2v2h-2z M-200 68h2v2h-2z
-            M-192 64h2v2h-2z M142 48h2v2h-2z
-            M240 -32h2v2h-2z M228 -38h2v2h-2z
-            M-216 64h2v2h-2z M50 72h2v2h-2z
-            M-18 -80h2v2h-2z M-228 22h2v2h-2z
-            M-46 84h2v2h-2z M218 4h2v2h-2z
-            M-202 -14h2v2h-2z M234 -10h2v2h-2z
-            M182 -70h2v2h-2z M172 -72h2v2h-2z
-            M180 -72h2v2h-2z M-18 -78h2v2h-2z
-            M118 54h2v2h-2z M-238 20h2v2h-2z
-            M-198 70h2v2h-2z M-116 84h2v2h-2z"/>
+              M28 76h2v2h-2z
+              M-190 -22h2v2h-2z
+              M-172 -34h2v2h-2z
+              M112 -84h2v2h-2z
+              M-2 82h2v2h-2z
+              M-240 50h2v2h-2z
+              M108 -82h2v2h-2z
+              M146 46h2v2h-2z
+              M-164 -38h2v2h-2z
+              M-24 -76h2v2h-2z
+              M-124 -56h2v2h-2z
+              M-204 -16h2v2h-2z
+              M-66 88h2v2h-2z
+              M-228 46h2v2h-2z
+              M-58 -72h2v2h-2z
+              M196 -66h2v2h-2z
+              M-178 74h2v2h-2z
+              M206 -60h2v2h-2z
+              M162 -78h2v2h-2z
+              M60 72h2v2h-2z
+              M220 -48h2v2h-2z
+              M-64 86h2v2h-2z
+              M-230 28h2v2h-2z
+              M-208 -12h2v2h-2z
+              M-210 -12h2v2h-2z
+              M202 -62h2v2h-2z
+              M138 -84h2v2h-2z
+              M130 50h2v2h-2z
+              M146 -84h2v2h-2z
+              M-214 -4h2v2h-2z
+              M-64 -70h2v2h-2z
+              M-220 -6h2v2h-2z
+              M-42 86h2v2h-2z
+              M234 -38h2v2h-2z
+              M204 14h2v2h-2z
+              M142 44h2v2h-2z
+              M-52 86h2v2h-2z
+              M220 -10h2v2h-2z
+              M-188 -28h2v2h-2z
+              M-104 86h2v2h-2z
+              M166 -80h2v2h-2z
+              M232 -34h2v2h-2z
+              M-76 88h2v2h-2z
+              M232 -16h2v2h-2z
+              M84 62h2v2h-2z
+              M140 48h2v2h-2z
+              M230 -10h2v2h-2z
+              M220 -52h2v2h-2z
+              M176 -72h2v2h-2z
+              M-236 22h2v2h-2z
+              M-150 -42h2v2h-2z
+              M-174 -30h2v2h-2z
+              M208 -58h2v2h-2z
+              M-54 -72h2v2h-2z
+              M28 76h2v2h-2z
+              M-242 22h2v2h-2z
+              M-230 8h2v2h-2z
+              M-210 -10h2v2h-2z
+              M228 -22h2v2h-2z
+              M216 -2h2v2h-2z
+              M-166 -34h2v2h-2z
+              M-132 84h2v2h-2z
+              M-72 -68h2v2h-2z
+              M220 0h2v2h-2z
+              M-116 -56h2v2h-2z
+              M-220 52h2v2h-2z
+              M-200 -16h2v2h-2z
+              M-80 86h2v2h-2z
+              M-148 80h2v2h-2z
+              M-158 78h2v2h-2z
+              M22 -84h2v2h-2z
+              M-32 -76h2v2h-2z
+              M-76 86h2v2h-2z
+              M28 78h2v2h-2z
+              M98 60h2v2h-2z
+              M196 22h2v2h-2z
+              M-90 84h2v2h-2z
+              M-218 62h2v2h-2z
+              M136 -84h2v2h-2z
+              M-148 -46h2v2h-2z
+              M166 -76h2v2h-2z
+              M178 30h2v2h-2z
+              M-234 18h2v2h-2z
+              M116 -86h2v2h-2z
+              M104 58h2v2h-2z
+              M-160 -42h2v2h-2z
+              M70 -86h2v2h-2z
+              M-50 86h2v2h-2z
+              M52 -84h2v2h-2z
+              M-200 68h2v2h-2z
+              M-192 64h2v2h-2z
+              M142 48h2v2h-2z
+              M240 -32h2v2h-2z
+              M228 -38h2v2h-2z
+              M-216 64h2v2h-2z
+              M50 72h2v2h-2z
+              M-18 -80h2v2h-2z
+              M-228 22h2v2h-2z
+              M-46 84h2v2h-2z
+              M218 4h2v2h-2z
+              M-202 -14h2v2h-2z
+              M234 -10h2v2h-2z
+              M182 -70h2v2h-2z
+              M172 -72h2v2h-2z
+              M180 -72h2v2h-2z
+              M-18 -78h2v2h-2z
+              M118 54h2v2h-2z
+              M-238 20h2v2h-2z
+              M-198 70h2v2h-2z
+              M-116 84h2v2h-2z"/>
 
-      <!-- ====================================== -->
-      <!-- 07. CENTRAL SUN                        -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- 06. CENTRAL SUN                      -->
+      <!-- ==================================== -->
 
       <ellipse rx="70"
                ry="34"
                transform="rotate(-8)"
                fill="url(#sun)"/>
 
-      <!-- Pulsating solar ring -->
-      <circle fill="none"
+      <!-- Solar pulse -->
+
+      <circle r="12"
+              fill="none"
               stroke="#ffd9a8"
-              stroke-width="1.2">
+              stroke-width="1.2"
+              stroke-opacity="0">
 
         <animate
           attributeName="r"
@@ -1637,29 +502,36 @@ just give me code for this
       </circle>
 
       <!-- Pixel sun -->
+
       <path transform="translate(-10.5 -10.5)"
             shape-rendering="crispEdges"
             fill="#fff4d6"
             filter="url(#glow)"
             d="
-            M6 0h9v3h-9z
-            M3 3h15v3h-15z
-            M0 6h21v9h-21z
-            M3 15h15v3h-15z
-            M6 18h9v3h-9z"/>
+              M6 0h9v3h-9z
+              M3 3h15v3h-15z
+              M0 6h21v9h-21z
+              M3 15h15v3h-15z
+              M6 18h9v3h-9z"/>
 
       <!-- Username -->
-      <g class="mono" font-size="12" font-weight="700">
 
-        <rect x="-48" y="14"
-              width="96" height="18"
+      <g class="mono"
+         font-size="12"
+         font-weight="700">
+
+        <rect x="-48"
+              y="14"
+              width="96"
+              height="18"
               rx="3"
               fill="#060a1f"
               fill-opacity=".9"
               stroke="#ffc98a"
               stroke-opacity=".8"/>
 
-        <text y="27"
+        <text x="0"
+              y="27"
               text-anchor="middle"
               fill="#fff1d6">YashBDesai</text>
 
@@ -1667,365 +539,485 @@ just give me code for this
 
     </g>
 
-    <!-- ======================================== -->
-    <!-- 08. ANIMATED PROJECT PLANETS             -->
-    <!-- ======================================== -->
+    <!-- ====================================== -->
+    <!-- 07. PROJECT PLANETS                    -->
+    <!-- ====================================== -->
 
     <g transform="translate(450 228)"
        class="mono"
        font-size="12"
        font-weight="700">
 
-      <!-- ====================================== -->
-      <!-- PLANET 01 — PersonaAI                  -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- PLANET 01 - PersonaAI                -->
+      <!-- ==================================== -->
 
-      <g color="#63eaff">
+      <g transform="translate(94.08 -13.22)">
 
-        <animateMotion
-          dur="12s"
-          begin="0.0s"
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
           repeatCount="indefinite"
-          path="M94.1 -13.2
-                A95 32.3 -8 1 1 -94.1 13.2
-                A95 32.3 -8 1 1 94.1 -13.2Z"/>
+          additive="replace"/>
 
-        <circle r="10"
-                fill="currentColor"
-                opacity=".16"/>
+        <g color="#63eaff">
 
-        <use xlink:href="#pl"
-             transform="scale(.8)"
-             shape-rendering="crispEdges"/>
-
-        <rect x="-40" y="-26"
-              width="80" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
-
-        <text x="0" y="-13.5"
-              text-anchor="middle"
-              fill="#d6f6ff">PersonaAI</text>
-
-      </g>
-
-      <!-- ====================================== -->
-      <!-- PLANET 02 — Justice Route              -->
-      <!-- ====================================== -->
-
-      <g color="#c28aff">
-
-        <animateMotion
-          dur="17s"
-          begin="-9.4s"
-          repeatCount="indefinite"
-          path="M133.7 -18.8
-                A135 45.9 -8 1 1 -133.7 18.8
-                A135 45.9 -8 1 1 133.7 -18.8Z"/>
-
-        <circle r="12"
-                fill="currentColor"
-                opacity=".16"/>
-
-        <use xlink:href="#pl"
-             transform="scale(1)"
-             shape-rendering="crispEdges"/>
-
-        <rect x="-54" y="-27"
-              width="109" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
-
-        <text x="0" y="-14.5"
-              text-anchor="middle"
-              fill="#f0e0ff">Justice Route</text>
-
-      </g>
-
-      <!-- ====================================== -->
-      <!-- PLANET 03 — YOG Security               -->
-      <!-- ====================================== -->
-
-      <g color="#4ade9c">
-
-        <animateMotion
-          dur="23s"
-          begin="-4.6s"
-          repeatCount="indefinite"
-          path="M173.3 -24.4
-                A175 59.5 -8 1 1 -173.3 24.4
-                A175 59.5 -8 1 1 173.3 -24.4Z"/>
-
-        <circle r="13"
-                fill="currentColor"
-                opacity=".16"/>
-
-        <!-- Mini orbiting moon -->
-        <circle r="2" fill="#e8eeff">
           <animateMotion
-            dur="3.2s"
+            dur="12s"
+            begin="0s"
             repeatCount="indefinite"
-            path="M12 0
-                  A12 5 0 1 1 -12 0
-                  A12 5 0 1 1 12 0Z"/>
-        </circle>
+            path="M94.1 -13.2
+                  A95 32.3 -8 1 1 -94.1 13.2
+                  A95 32.3 -8 1 1 94.1 -13.2Z"/>
 
-        <use xlink:href="#pl"
-             transform="scale(1.1)"
-             shape-rendering="crispEdges"/>
+          <circle r="10"
+                  fill="currentColor"
+                  opacity=".16"/>
 
-        <rect x="-51" y="-28"
-              width="102" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
+          <use xlink:href="#pixelPlanet"
+               transform="scale(.8)"
+               shape-rendering="crispEdges"/>
 
-        <text x="0" y="-15"
-              text-anchor="middle"
-              fill="#d5ffe9">YOG Security</text>
+          <rect x="-40"
+                y="-26"
+                width="80"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
 
+          <text x="0"
+                y="-13.5"
+                text-anchor="middle"
+                fill="#d6f6ff">PersonaAI</text>
+
+        </g>
       </g>
 
-      <!-- ====================================== -->
-      <!-- PLANET 04 — Conduit                    -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- PLANET 02 - Justice Route            -->
+      <!-- ==================================== -->
 
-      <g color="#ff7ad9">
+      <g transform="translate(-111.91 -11.52)">
 
-        <animateMotion
-          dur="30s"
-          begin="-24s"
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
           repeatCount="indefinite"
-          path="M212.9 -29.9
-                A215 73.1 -8 1 1 -212.9 29.9
-                A215 73.1 -8 1 1 212.9 -29.9Z"/>
+          additive="replace"/>
 
-        <circle r="11"
-                fill="currentColor"
-                opacity=".16"/>
+        <g color="#c28aff">
 
-        <use xlink:href="#pl"
-             transform="scale(.9)"
-             shape-rendering="crispEdges"/>
+          <animateMotion
+            dur="17s"
+            begin="-9.4s"
+            repeatCount="indefinite"
+            path="M133.7 -18.8
+                  A135 45.9 -8 1 1 -133.7 18.8
+                  A135 45.9 -8 1 1 133.7 -18.8Z"/>
 
-        <rect x="-32" y="-26"
-              width="65" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
+          <circle r="12"
+                  fill="currentColor"
+                  opacity=".16"/>
 
-        <text x="0" y="-14"
-              text-anchor="middle"
-              fill="#ffe0f6">Conduit</text>
+          <use xlink:href="#pixelPlanet"
+               transform="scale(1)"
+               shape-rendering="crispEdges"/>
 
+          <rect x="-54"
+                y="-27"
+                width="109"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
+
+          <text x="0"
+                y="-14.5"
+                text-anchor="middle"
+                fill="#f0e0ff">Justice Route</text>
+
+        </g>
       </g>
 
-      <!-- ====================================== -->
-      <!-- PLANET 05 — VikasSetu                  -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- PLANET 03 - YOG Security             -->
+      <!-- ==================================== -->
 
-      <g color="#7aa2ff">
+      <g transform="translate(134.33 21.33)">
 
-        <animateMotion
-          dur="38s"
-          begin="-15.2s"
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
           repeatCount="indefinite"
-          path="M252.5 -35.5
-                A255 86.7 -8 1 1 -252.5 35.5
-                A255 86.7 -8 1 1 252.5 -35.5Z"/>
+          additive="replace"/>
 
-        <circle r="17"
-                fill="currentColor"
-                opacity=".16"/>
+        <g color="#4ade9c">
 
-        <use xlink:href="#pl"
-             transform="scale(1.6)"
-             shape-rendering="crispEdges"/>
+          <animateMotion
+            dur="23s"
+            begin="-4.6s"
+            repeatCount="indefinite"
+            path="M173.3 -24.4
+                  A175 59.5 -8 1 1 -173.3 24.4
+                  A175 59.5 -8 1 1 173.3 -24.4Z"/>
 
-        <rect x="-40" y="-30"
-              width="80" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
+          <circle r="13"
+                  fill="currentColor"
+                  opacity=".16"/>
 
-        <text x="0" y="-17.5"
-              text-anchor="middle"
-              fill="#dbe6ff">VikasSetu</text>
+          <!-- Mini moon -->
 
+          <circle r="2" fill="#e8eeff">
+
+            <animateMotion
+              dur="3.2s"
+              repeatCount="indefinite"
+              path="M12 0
+                    A12 5 0 1 1 -12 0
+                    A12 5 0 1 1 12 0Z"/>
+
+          </circle>
+
+          <use xlink:href="#pixelPlanet"
+               transform="scale(1.1)"
+               shape-rendering="crispEdges"/>
+
+          <rect x="-51"
+                y="-28"
+                width="102"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
+
+          <text x="0"
+                y="-15"
+                text-anchor="middle"
+                fill="#d5ffe9">YOG Security</text>
+
+        </g>
       </g>
 
-      <!-- ====================================== -->
-      <!-- PLANET 06 — Lost & Found               -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- PLANET 04 - Conduit                  -->
+      <!-- ==================================== -->
 
-      <g color="#a78bfa">
+      <g transform="translate(37.98 -77.26)">
 
-        <animateMotion
-          dur="46s"
-          begin="-4.6s"
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
           repeatCount="indefinite"
-          path="M292.1 -41.1
-                A295 100.3 -8 1 1 -292.1 41.1
-                A295 100.3 -8 1 1 292.1 -41.1Z"/>
+          additive="replace"/>
 
-        <circle r="16"
-                fill="currentColor"
-                opacity=".16"/>
+        <g color="#ff7ad9">
 
-        <!-- Saturn-style planetary ring -->
-        <ellipse rx="19"
-                 ry="4"
-                 transform="rotate(-18)"
-                 fill="none"
-                 stroke="#e9e2ff"
-                 stroke-width="1.6"
-                 opacity=".85"/>
+          <animateMotion
+            dur="30s"
+            begin="-24s"
+            repeatCount="indefinite"
+            path="M212.9 -29.9
+                  A215 73.1 -8 1 1 -212.9 29.9
+                  A215 73.1 -8 1 1 212.9 -29.9Z"/>
 
-        <use xlink:href="#pl"
-             transform="scale(1.4)"
-             shape-rendering="crispEdges"/>
+          <circle r="11"
+                  fill="currentColor"
+                  opacity=".16"/>
 
-        <rect x="-44" y="-29"
-              width="87" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
+          <use xlink:href="#pixelPlanet"
+               transform="scale(.9)"
+               shape-rendering="crispEdges"/>
 
-        <text x="0" y="-16.5"
-              text-anchor="middle"
-              fill="#e9e2ff">Lost&amp;Found</text>
+          <rect x="-32"
+                y="-26"
+                width="65"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
 
+          <text x="0"
+                y="-14"
+                text-anchor="middle"
+                fill="#ffe0f6">Conduit</text>
+
+        </g>
       </g>
 
-      <!-- ====================================== -->
-      <!-- PLANET 07 — Explorush.in               -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- PLANET 05 - VikasSetu                -->
+      <!-- ==================================== -->
 
-      <g color="#8be9ff">
+      <g transform="translate(-179.58 83.82)">
 
-        <animateMotion
-          dur="55s"
-          begin="-35.8s"
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
           repeatCount="indefinite"
-          path="M326.8 -45.9
-                A330 112.2 -8 1 1 -326.8 45.9
-                A330 112.2 -8 1 1 326.8 -45.9Z"/>
+          additive="replace"/>
 
-        <circle r="13"
-                fill="currentColor"
-                opacity=".16"/>
+        <g color="#7aa2ff">
 
-        <use xlink:href="#pl"
-             transform="scale(1.1)"
-             shape-rendering="crispEdges"/>
+          <animateMotion
+            dur="38s"
+            begin="-15.2s"
+            repeatCount="indefinite"
+            path="M252.5 -35.5
+                  A255 86.7 -8 1 1 -252.5 35.5
+                  A255 86.7 -8 1 1 252.5 -35.5Z"/>
 
-        <rect x="-51" y="-28"
-              width="102" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
+          <circle r="17"
+                  fill="currentColor"
+                  opacity=".16"/>
 
-        <text x="0" y="-15"
-              text-anchor="middle"
-              fill="#e4faff">Explorush.in</text>
+          <use xlink:href="#pixelPlanet"
+               transform="scale(1.6)"
+               shape-rendering="crispEdges"/>
 
+          <rect x="-40"
+                y="-30"
+                width="80"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
+
+          <text x="0"
+                y="-17.5"
+                text-anchor="middle"
+                fill="#dbe6ff">VikasSetu</text>
+
+        </g>
       </g>
 
-      <!-- ====================================== -->
-      <!-- PLANET 08 — AuraKart                   -->
-      <!-- ====================================== -->
+      <!-- ==================================== -->
+      <!-- PLANET 06 - Lost and Found           -->
+      <!-- ==================================== -->
 
-      <g color="#ffd36b">
+      <g transform="translate(257.59 15.96)">
 
-        <animateMotion
-          dur="65s"
-          begin="-58.5s"
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
           repeatCount="indefinite"
-          path="M361.4 -50.8
-                A365 124.1 -8 1 1 -361.4 50.8
-                A365 124.1 -8 1 1 361.4 -50.8Z"/>
+          additive="replace"/>
 
-        <circle r="12"
-                fill="currentColor"
-                opacity=".16"/>
+        <g color="#a78bfa">
 
-        <use xlink:href="#pl"
-             transform="scale(1)"
-             shape-rendering="crispEdges"/>
+          <animateMotion
+            dur="46s"
+            begin="-4.6s"
+            repeatCount="indefinite"
+            path="M292.1 -41.1
+                  A295 100.3 -8 1 1 -292.1 41.1
+                  A295 100.3 -8 1 1 292.1 -41.1Z"/>
 
-        <rect x="-36" y="-27"
-              width="72" height="17"
-              rx="3"
-              fill="#060a1f"
-              fill-opacity=".86"
-              stroke="currentColor"
-              stroke-opacity=".45"/>
+          <circle r="16"
+                  fill="currentColor"
+                  opacity=".16"/>
 
-        <text x="0" y="-14.5"
-              text-anchor="middle"
-              fill="#fff1c9">AuraKart</text>
+          <!-- Saturn ring -->
 
+          <ellipse rx="19"
+                   ry="4"
+                   transform="rotate(-18)"
+                   fill="none"
+                   stroke="#e9e2ff"
+                   stroke-width="1.6"
+                   opacity=".85"/>
+
+          <use xlink:href="#pixelPlanet"
+               transform="scale(1.4)"
+               shape-rendering="crispEdges"/>
+
+          <rect x="-44"
+                y="-29"
+                width="87"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
+
+          <text x="0"
+                y="-16.5"
+                text-anchor="middle"
+                fill="#e9e2ff">Lost&amp;Found</text>
+
+        </g>
+      </g>
+
+      <!-- ==================================== -->
+      <!-- PLANET 07 - Explorush.in             -->
+      <!-- ==================================== -->
+
+      <g transform="translate(-181.69 -71.58)">
+
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
+          repeatCount="indefinite"
+          additive="replace"/>
+
+        <g color="#8be9ff">
+
+          <animateMotion
+            dur="55s"
+            begin="-35.8s"
+            repeatCount="indefinite"
+            path="M326.8 -45.9
+                  A330 112.2 -8 1 1 -326.8 45.9
+                  A330 112.2 -8 1 1 326.8 -45.9Z"/>
+
+          <circle r="13"
+                  fill="currentColor"
+                  opacity=".16"/>
+
+          <use xlink:href="#pixelPlanet"
+               transform="scale(1.1)"
+               shape-rendering="crispEdges"/>
+
+          <rect x="-51"
+                y="-28"
+                width="102"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
+
+          <text x="0"
+                y="-15"
+                text-anchor="middle"
+                fill="#e4faff">Explorush.in</text>
+
+        </g>
+      </g>
+
+      <!-- ==================================== -->
+      <!-- PLANET 08 - AuraKart                 -->
+      <!-- ==================================== -->
+
+      <g transform="translate(229.02 -125.32)">
+
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 0;0 0"
+          dur="1s"
+          repeatCount="indefinite"
+          additive="replace"/>
+
+        <g color="#ffd36b">
+
+          <animateMotion
+            dur="65s"
+            begin="-58.5s"
+            repeatCount="indefinite"
+            path="M361.4 -50.8
+                  A365 124.1 -8 1 1 -361.4 50.8
+                  A365 124.1 -8 1 1 361.4 -50.8Z"/>
+
+          <circle r="12"
+                  fill="currentColor"
+                  opacity=".16"/>
+
+          <use xlink:href="#pixelPlanet"
+               transform="scale(1)"
+               shape-rendering="crispEdges"/>
+
+          <rect x="-36"
+                y="-27"
+                width="72"
+                height="17"
+                rx="3"
+                fill="#060a1f"
+                fill-opacity=".86"
+                stroke="currentColor"
+                stroke-opacity=".45"/>
+
+          <text x="0"
+                y="-14.5"
+                text-anchor="middle"
+                fill="#fff1c9">AuraKart</text>
+
+        </g>
       </g>
 
     </g>
 
-    <!-- ======================================== -->
-    <!-- 09. TELEMETRY INTERFACE                  -->
-    <!-- ======================================== -->
+    <!-- ====================================== -->
+    <!-- 08. TELEMETRY INTERFACE                -->
+    <!-- ====================================== -->
 
     <g class="mono" font-size="12">
 
-      <!-- Live indicator -->
-      <rect x="22" y="22"
-            width="6" height="6"
-            fill="#4ade9c">
+      <!-- Live status indicator -->
 
-        <animate
-          attributeName="opacity"
-          values="1;.3;1"
-          dur="2s"
-          repeatCount="indefinite"/>
-
-      </rect>
+      <rect x="22"
+            y="22"
+            width="6"
+            height="6"
+            fill="#4ade9c"
+            class="live"/>
 
       <!-- Top left -->
-      <text x="38" y="29"
+
+      <text x="38"
+            y="29"
             fill="#dce5ff"
             font-weight="700">galactic telemetry // yash desai</text>
 
       <!-- Top right -->
-      <text x="878" y="29"
+
+      <text x="878"
+            y="29"
             text-anchor="end"
             fill="#9ab0ff">8 projects in orbit</text>
 
       <!-- Bottom left -->
-      <text x="22" y="418"
+
+      <text x="22"
+            y="418"
             fill="#7c88c0">full-stack • ai • cybersecurity</text>
 
     </g>
 
-    <!-- ======================================== -->
-    <!-- 10. OUTER BORDER                         -->
-    <!-- ======================================== -->
+    <!-- ====================================== -->
+    <!-- 09. OUTER BORDER                       -->
+    <!-- ====================================== -->
 
-    <rect x=".75" y=".75"
-          width="898.5" height="438.5"
+    <rect x=".75"
+          y=".75"
+          width="898.5"
+          height="438.5"
           rx="16"
           fill="none"
           stroke="#7084e5"
@@ -2035,8 +1027,3 @@ just give me code for this
   </g>
 
 </svg>
-
-
-
-
-
