@@ -97,6 +97,10 @@
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YashBDesai&label=Orbit+visits&color=8da2ff&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
   <picture>
     <img src="./assets/footer-wave.svg" width="100%" alt="Footer wave" />
   </picture>
