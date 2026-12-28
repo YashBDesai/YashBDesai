@@ -24,16 +24,16 @@
 ---
 
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Brightest stars: what I'm building, managing and contributing to" />
+  <img src="./header.svg" width="100%" alt="Brightest stars: what I'm building, managing and contributing to" />
 </p>
 
 <p align="center">
-  <a href="https://personaai-samy.vercel.app/"><img src="./assets/persona.svg" width="49%" alt="PersonaAI: AI-driven personal development platform with conversational roleplay, social mentoring, voice experiences, micro-learning and performance tracking." /></a>
+  <a href="https://personaai-samy.vercel.app/"><img src="./persona.svg" width="49%" alt="PersonaAI: AI-driven personal development platform with conversational roleplay, social mentoring, voice experiences, micro-learning and performance tracking." /></a>
   <a href="https://conduit-face.vercel.app/"><img src="./assets/conduit.svg" width="49%" alt="Conduit: Autonomous pipeline that scans repositories, analyzes security issues, generates verified fixes and automates GitHub pull requests." /></a>
-  <a href="https://justice-route.vercel.app/"><img src="./assets/justice.svg" width="49%" alt="Justice Route: AI-assisted police investigation platform for FIR analysis, CCTV request generation, precise location intelligence and case workflows." /></a>
-  <a href="https://vikassetu-aamchi-shala.vercel.app/"><img src="./assets/vikassetu.svg" width="49%" alt="VikasSetu: Supports preschool teachers with child records, attendance, observations, progress tracking, activities and recommendations." /></a>
-  <a href="https://findit-tracker.vercel.app/"><img src="./assets/findit.svg" width="49%" alt="FindIt: Fr. CRCE lost-and-found tracker built on a hash table, max-heap, graph BFS, queue and stack for instant search, urgent-first listing and fair claim review." /></a>
-  <a href="https://github.com/YashBDesai?tab=repositories"><img src="./assets/sandbox.svg" width="49%" alt="Sandbox Projects: Exploring AI-driven applications, automation, developer tools, creative interfaces and experimental digital experiences." /></a>
+  <a href="https://justice-route.vercel.app/"><img src="./justice.svg" width="49%" alt="Justice Route: AI-assisted police investigation platform for FIR analysis, CCTV request generation, precise location intelligence and case workflows." /></a>
+  <a href="https://vikassetu-aamchi-shala.vercel.app/"><img src="./vikassetu.svg" width="49%" alt="VikasSetu: Supports preschool teachers with child records, attendance, observations, progress tracking, activities and recommendations." /></a>
+  <a href="https://findit-tracker.vercel.app/"><img src="./findit.svg" width="49%" alt="FindIt: Fr. CRCE lost-and-found tracker built on a hash table, max-heap, graph BFS, queue and stack for instant search, urgent-first listing and fair claim review." /></a>
+  <a href="https://github.com/YashBDesai?tab=repositories"><img src="./sandbox.svg" width="49%" alt="Sandbox Projects: Exploring AI-driven applications, automation, developer tools, creative interfaces and experimental digital experiences." /></a>
 </p>
 
 ---
