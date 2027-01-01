@@ -1,3 +1,4 @@
+
 <div align="center">
   <picture>
     <img src="./assets/header-wave.svg" width="100%" alt="Yash Desai" />
@@ -38,53 +39,6 @@
 
 ---
 
-<p><b>🧭 INTERACTIVE BREAKDOWN</b><br /><sub>tap to expand or collapse</sub></p>
-
-<details>
-  <summary>⚡ <strong>Core Capabilities &amp; Focus</strong></summary>
-  <br />
-
-  🎯 <strong>Frontend Development:</strong> Building responsive user interfaces, interactive experiences, and modern web applications using React and Next.js.<br />
-
-  ⚙️ <strong>Backend Development:</strong> Developing REST APIs, server-side functionality, and application architecture using Node.js, Express, and FastAPI.<br />
-
-  🤖 <strong>AI Engineering &amp; Integration:</strong> Building AI-powered applications, integrating LLM APIs, and experimenting with multi-agent workflows and intelligent automation.<br />
-
-  🛡️ <strong>Problem Solving &amp; Security:</strong> Exploring automated vulnerability analysis, intelligent debugging, and practical software engineering solutions.<br />
-
-  🛠️ <strong>Product Development:</strong> Turning complex ideas into functional applications through prototyping, experimentation, and continuous iteration.
-</details>
-
-<details>
-  <summary>🧰 <strong>Development &amp; AI Build Stack</strong></summary>
-  <br />
-
-  | Domain | Tools &amp; Platforms |
-  | :--- | :--- |
-  | **Programming Languages** | C, JavaScript, Python |
-  | **Frontend Development** | React, Next.js, HTML, CSS |
-  | **Backend Development** | Node.js, Express.js, FastAPI |
-  | **Databases** | MongoDB, SQLite |
-  | **AI &amp; Integration** | LLM APIs, Gemini, AI-assisted workflows |
-  | **Development Tools** | Git, GitHub, VS Code |
-  | **Deployment** | Vercel |
-
-</details>
-
-<details>
-  <summary>🌱 <strong>Currently Exploring</strong></summary>
-  <br />
-
-  - Advanced full-stack development and scalable application architecture.
-  - AI agents, multi-agent systems, and intelligent automation.
-  - AI-powered developer tools and security workflows.
-  - Creative UI/UX and interactive web experiences.
-  - Building practical products that solve real-world problems.
-
-</details>
-
----
-
 <p align="center">
   <i>"Turning ideas into products, problems into solutions, and curiosity into code."</i>
 </p>
@@ -98,6 +52,49 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YashBDesai&label=Orbit+visits&color=8da2ff&style=flat-square" alt="Profile views" />
 </p>
+
+---
+
+<!-- GITHUB STATISTICS -->
+<p align="center">
+  <b>📊 GITHUB STATISTICS</b><br />
+  <sub>my coding activity, contributions &amp; technology footprint</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/YashBDesai">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=YashBDesai&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=F0C674&text_color=C9D1D9&icon_color=F0C674"
+      height="170"
+      alt="Yash Desai GitHub Statistics"
+    />
+  </a>
+  <a href="https://github.com/YashBDesai?tab=repositories">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashBDesai&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=F0C674&text_color=C9D1D9"
+      height="170"
+      alt="Most Used Programming Languages"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=YashBDesai&hide_border=true&background=0D1117&ring=F0C674&fire=F0C674&currStreakLabel=F0C674&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"
+    width="70%"
+    alt="Yash Desai GitHub Contribution Streak"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=YashBDesai&bg_color=0D1117&color=C9D1D9&line=F0C674&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="Yash Desai GitHub Contribution Activity Graph"
+  />
+</p>
+
+---
 
 <p align="center">
   <picture>
