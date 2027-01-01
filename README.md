@@ -61,22 +61,6 @@
   <sub>my coding activity, contributions &amp; technology footprint</sub>
 </p>
 
-<p align="center">
-  <a href="https://github.com/YashBDesai">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=YashBDesai&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=F0C674&text_color=C9D1D9&icon_color=F0C674"
-      height="170"
-      alt="Yash Desai GitHub Statistics"
-    />
-  </a>
-  <a href="https://github.com/YashBDesai?tab=repositories">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashBDesai&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=F0C674&text_color=C9D1D9"
-      height="170"
-      alt="Most Used Programming Languages"
-    />
-  </a>
-</p>
 
 <p align="center">
   <img
